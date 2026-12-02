@@ -523,6 +523,7 @@ final class GameProgress: ObservableObject {
 
     /// Wipes all saved progress (handy for testing / a "reset" button).
     func resetAll() {
+        QuizResume.discardAll()
         stars = [:]
         gems = 0
         ownedStickers = []

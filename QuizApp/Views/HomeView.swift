@@ -189,6 +189,31 @@ struct HomeView: View {
             Music.shared.beginWatchingForSpeech()
             // Back on the map, whichever adventure they came from.
             Music.shared.play(Music.mapTrack)
+            reopenUnfinishedLevel()
+        }
+    }
+
+    /// Set once the app has looked for a level to take the child back to, so
+    /// coming back to the map later in the same visit never jumps away again.
+    @State private var checkedForUnfinishedLevel = false
+
+    /// If iOS closed the app while a level was on screen, go straight back
+    /// into it — the trail, then the level, which picks up at the question
+    /// the child was on. Only levels that are still open to them, and only
+    /// once per launch.
+    private func reopenUnfinishedLevel() {
+        guard !checkedForUnfinishedLevel else { return }
+        checkedForUnfinishedLevel = true
+        guard let route = QuizResume.levelToReopen(),
+              let island = QuizData.island(id: route.islandID),
+              progress.isIslandUnlocked(island: island, allIslands: islands),
+              progress.isLevelUnlocked(island: island, level: route.levelNumber,
+                                       allIslands: islands)
+        else { return }
+        // After this pass, so the map has finished appearing first.
+        DispatchQueue.main.async {
+            path.append(island)
+            path.append(route)
         }
     }
 

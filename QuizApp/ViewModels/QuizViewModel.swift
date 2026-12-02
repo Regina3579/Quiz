@@ -31,6 +31,10 @@ final class QuizViewModel: ObservableObject {
     init(island: Island, level: Level) {
         self.island = island
         self.level = level
+        // Pick up where the child left off, if this level was half played.
+        if let saved = QuizResume.load(islandID: island.id, level: level.number) {
+            restore(saved)
+        }
     }
 
     // MARK: - Derived state
@@ -73,6 +77,7 @@ final class QuizViewModel: ObservableObject {
 
         // Cheery sound + vibration for correct, buzzer + vibration for wrong.
         if correct { Sound.correct() } else { Sound.wrong() }
+        persist()
     }
 
     /// How many hints have been bought for the question showing now, the
@@ -122,11 +127,14 @@ final class QuizViewModel: ObservableObject {
         guard canBuyHint else { return }
         if hasClue, clue == nil {
             clue = HintBook.clue(for: currentQuestion.prompt)
-            return
+        } else {
+            let wrong = currentQuestion.options.indices
+                .filter { $0 != currentQuestion.correctIndex && !eliminated.contains($0) }
+            if let struck = wrong.randomElement() { eliminated.insert(struck) }
         }
-        let wrong = currentQuestion.options.indices
-            .filter { $0 != currentQuestion.correctIndex && !eliminated.contains($0) }
-        if let struck = wrong.randomElement() { eliminated.insert(struck) }
+        // Saved straight away: the gems are already spent, so a child who
+        // leaves and comes back must find the hint still there, not pay twice.
+        persist()
     }
 
     /// Whether 50-50 Magic is worth offering.
@@ -142,12 +150,18 @@ final class QuizViewModel: ObservableObject {
         let wrong = currentQuestion.options.indices
             .filter { $0 != currentQuestion.correctIndex }
         eliminated = Set(wrong.shuffled().prefix(hintsPossible))
+        persist()
     }
 
     func next() {
         guard hasAnswered else { return }
         if isLastQuestion {
             isFinished = true
+            // A finished level is banked by the result screen, so there is
+            // nothing left to resume. Clearing it here also means a child
+            // who closes the app on the result screen does not reopen into
+            // a fresh attempt.
+            QuizResume.finished(islandID: island.id, level: level.number)
             return
         }
         currentIndex += 1
@@ -155,6 +169,7 @@ final class QuizViewModel: ObservableObject {
         hasAnswered = false
         eliminated = []
         clue = nil
+        persist()
     }
 
     func restart() {
@@ -166,5 +181,159 @@ final class QuizViewModel: ObservableObject {
         results = []
         eliminated = []
         clue = nil
+        QuizResume.discard(islandID: island.id, level: level.number)
+    }
+
+    // MARK: - Leaving and coming back
+
+    /// Writes the round as it stands, so it survives the app being closed.
+    ///
+    /// iOS closes apps in the background whenever it needs the memory — this
+    /// one carries a lot of artwork, so that can be minutes — and a child
+    /// who answered seven questions should not come back to question one.
+    private func persist() {
+        guard !isFinished else { return }
+        QuizResume.save(QuizResume.Snapshot(
+            islandID: island.id,
+            level: level.number,
+            currentIndex: currentIndex,
+            score: score,
+            results: results,
+            selectedOption: selectedOption,
+            hasAnswered: hasAnswered,
+            eliminated: eliminated.sorted(),
+            clue: clue,
+            prompt: currentQuestion.prompt))
+    }
+
+    /// Puts a saved round back, but only if it still fits the level.
+    ///
+    /// An update can change a level's questions. Rather than drop a child
+    /// into the middle of a level that no longer matches what was saved —
+    /// a different question, or a score that does not add up — the save is
+    /// thrown away and the level simply starts from the top.
+    private func restore(_ saved: QuizResume.Snapshot) {
+        let fits: Bool = {
+            guard questions.indices.contains(saved.currentIndex) else { return false }
+            let question = questions[saved.currentIndex]
+            guard question.prompt == saved.prompt else { return false }
+            guard saved.results.count == saved.currentIndex + (saved.hasAnswered ? 1 : 0),
+                  saved.score == saved.results.filter({ $0 }).count else { return false }
+            if saved.hasAnswered {
+                guard let pick = saved.selectedOption,
+                      question.options.indices.contains(pick),
+                      question.isCorrect(pick) == saved.results.last else { return false }
+            }
+            return saved.eliminated.allSatisfy {
+                question.options.indices.contains($0) && $0 != question.correctIndex
+            }
+        }()
+
+        guard fits else {
+            QuizResume.discard(islandID: island.id, level: level.number)
+            return
+        }
+        currentIndex = saved.currentIndex
+        score = saved.score
+        results = saved.results
+        selectedOption = saved.hasAnswered ? saved.selectedOption : nil
+        hasAnswered = saved.hasAnswered
+        eliminated = Set(saved.eliminated)
+        clue = saved.clue
+    }
+}
+
+// MARK: - Saved rounds
+
+/// Half-played levels, kept on the phone so a round survives the app being
+/// closed.
+///
+/// One save per level, so leaving Dino Valley level 3 halfway and playing
+/// something else does not cost the Dino Valley progress. The app also
+/// remembers which level's screen was open when it went away, so that if iOS
+/// closed it in the background the child is taken straight back there.
+enum QuizResume {
+
+    struct Snapshot: Codable, Equatable {
+        let islandID: Int
+        let level: Int
+        let currentIndex: Int
+        let score: Int
+        let results: [Bool]
+        let selectedOption: Int?
+        let hasAnswered: Bool
+        let eliminated: [Int]
+        let clue: String?
+        /// The question that was showing, to notice if an update changed it.
+        let prompt: String
+    }
+
+    private static let savesKey = "quizspark.quiz.inProgress.v1"
+    private static let openKey  = "quizspark.quiz.openWhenLeft.v1"
+    private static var defaults: UserDefaults { .standard }
+
+    private static func key(_ islandID: Int, _ level: Int) -> String { "\(islandID)-\(level)" }
+
+    private static func all() -> [String: Snapshot] {
+        guard let data = defaults.data(forKey: savesKey),
+              let saves = try? JSONDecoder().decode([String: Snapshot].self, from: data)
+        else { return [:] }
+        return saves
+    }
+
+    private static func write(_ saves: [String: Snapshot]) {
+        if let data = try? JSONEncoder().encode(saves) {
+            defaults.set(data, forKey: savesKey)
+        }
+    }
+
+    static func load(islandID: Int, level: Int) -> Snapshot? {
+        all()[key(islandID, level)]
+    }
+
+    /// Saves a round and marks its level as the one on screen.
+    static func save(_ snapshot: Snapshot) {
+        var saves = all()
+        let k = key(snapshot.islandID, snapshot.level)
+        saves[k] = snapshot
+        write(saves)
+        defaults.set(k, forKey: openKey)
+    }
+
+    /// Throws a level's save away — Play Again, or a save that no longer fits.
+    static func discard(islandID: Int, level: Int) {
+        var saves = all()
+        saves[key(islandID, level)] = nil
+        write(saves)
+    }
+
+    /// A level was finished: nothing to resume, and nothing to reopen.
+    static func finished(islandID: Int, level: Int) {
+        discard(islandID: islandID, level: level)
+        if defaults.string(forKey: openKey) == key(islandID, level) {
+            defaults.removeObject(forKey: openKey)
+        }
+    }
+
+    /// The child closed the level themselves with the ✕. Their place in it is
+    /// kept for when they tap that level again, but the app should not open
+    /// it on its own next time — they chose to leave.
+    static func leftOnPurpose() {
+        defaults.removeObject(forKey: openKey)
+    }
+
+    /// The level whose screen was open when the app went away, if it still
+    /// has a round to resume. Read once, when the app starts.
+    static func levelToReopen() -> LevelRoute? {
+        guard let k = defaults.string(forKey: openKey), all()[k] != nil else { return nil }
+        let parts = k.split(separator: "-").compactMap { Int($0) }
+        guard parts.count == 2 else { return nil }
+        return LevelRoute(islandID: parts[0], levelNumber: parts[1])
+    }
+
+    /// Wipes every saved round, for a full reset.
+    static func discardAll() {
+        defaults.removeObject(forKey: savesKey)
+        defaults.removeObject(forKey: openKey)
     }
 }

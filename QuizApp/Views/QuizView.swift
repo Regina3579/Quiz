@@ -90,6 +90,9 @@ struct QuizView: View {
                 if !model.isFinished {
                     Button {
                         Haptics.play(.light)
+                        // Their place is kept for the next time they tap this
+                        // level; the app just won't reopen it by itself.
+                        QuizResume.leftOnPurpose()
                         dismiss()
                     } label: {
                         Image(systemName: "xmark")
