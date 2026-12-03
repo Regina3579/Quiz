@@ -1,0 +1,3281 @@
+{
+ "assetCatalog": "QuizApp/Assets.xcassets",
+ "appIcon": {
+  "file": "QuizApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+  "size": [
+   1024,
+   1024
+  ],
+  "note": "1024x1024, no transparency; Android needs an adaptive icon (foreground+background layers) generated from it"
+ },
+ "images": [
+  {
+   "name": "BgAdventureMap",
+   "file": "BgAdventureMap.jpg",
+   "w": 853,
+   "h": 1844,
+   "transparent": false,
+   "kb": 478,
+   "usedBy": [],
+   "android": "bg_adventure_map"
+  },
+  {
+   "name": "BgAncient",
+   "file": "BgAncient.jpg",
+   "w": 693,
+   "h": 1500,
+   "transparent": false,
+   "kb": 401,
+   "usedBy": [
+    "Ancient Kingdom background (trail, quiz, ladder sheet)",
+    "referenced in QuizData"
+   ],
+   "android": "bg_ancient"
+  },
+  {
+   "name": "BgBlossom",
+   "file": "BgBlossom.jpg",
+   "w": 692,
+   "h": 1500,
+   "transparent": false,
+   "kb": 468,
+   "usedBy": [
+    "Blossom Garden background (trail, quiz, ladder sheet)",
+    "referenced in QuizData"
+   ],
+   "android": "bg_blossom"
+  },
+  {
+   "name": "BgBrain",
+   "file": "BgBrain.jpg",
+   "w": 693,
+   "h": 1500,
+   "transparent": false,
+   "kb": 398,
+   "usedBy": [
+    "Brain Castle background (trail, quiz, ladder sheet)",
+    "referenced in QuizData"
+   ],
+   "android": "bg_brain"
+  },
+  {
+   "name": "BgChampion",
+   "file": "BgChampion.jpg",
+   "w": 692,
+   "h": 1500,
+   "transparent": false,
+   "kb": 412,
+   "usedBy": [
+    "Champion's Summit background (trail, quiz, ladder sheet)",
+    "referenced in QuizData"
+   ],
+   "android": "bg_champion"
+  },
+  {
+   "name": "BgDino",
+   "file": "BgDino.jpg",
+   "w": 693,
+   "h": 1500,
+   "transparent": false,
+   "kb": 385,
+   "usedBy": [
+    "Dino Valley background (trail, quiz, ladder sheet)",
+    "referenced in QuizData"
+   ],
+   "android": "bg_dino"
+  },
+  {
+   "name": "BgExplorer",
+   "file": "BgExplorer.jpg",
+   "w": 693,
+   "h": 1500,
+   "transparent": false,
+   "kb": 351,
+   "usedBy": [
+    "Explorer's Trail background (trail, quiz, ladder sheet)",
+    "referenced in QuizData"
+   ],
+   "android": "bg_explorer"
+  },
+  {
+   "name": "BgGalaxy",
+   "file": "BgGalaxy.jpg",
+   "w": 693,
+   "h": 1500,
+   "transparent": false,
+   "kb": 345,
+   "usedBy": [
+    "Galaxy Quest background (trail, quiz, ladder sheet)",
+    "referenced in QuizData"
+   ],
+   "android": "bg_galaxy"
+  },
+  {
+   "name": "BgJungle",
+   "file": "BgJungle.jpg",
+   "w": 693,
+   "h": 1500,
+   "transparent": false,
+   "kb": 454,
+   "usedBy": [
+    "Jungle Kingdom background (trail, quiz, ladder sheet)",
+    "referenced in QuizData, TrophyRoomView"
+   ],
+   "android": "bg_jungle"
+  },
+  {
+   "name": "BgMapFrame",
+   "file": "BgMapFrame.png",
+   "w": 851,
+   "h": 1847,
+   "transparent": false,
+   "kb": 2669,
+   "usedBy": [
+    "referenced in HomeView"
+   ],
+   "android": "bg_map_frame"
+  },
+  {
+   "name": "BgOcean",
+   "file": "BgOcean.jpg",
+   "w": 693,
+   "h": 1500,
+   "transparent": false,
+   "kb": 414,
+   "usedBy": [
+    "Ocean Paradise background (trail, quiz, ladder sheet)",
+    "referenced in QuizData"
+   ],
+   "android": "bg_ocean"
+  },
+  {
+   "name": "BgScience",
+   "file": "BgScience.jpg",
+   "w": 693,
+   "h": 1500,
+   "transparent": false,
+   "kb": 340,
+   "usedBy": [
+    "Science Lab background (trail, quiz, ladder sheet)",
+    "referenced in QuizData"
+   ],
+   "android": "bg_science"
+  },
+  {
+   "name": "CupBronze",
+   "file": "CupBronze.png",
+   "w": 371,
+   "h": 360,
+   "transparent": true,
+   "kb": 139,
+   "usedBy": [
+    "referenced in TrophyRoomView"
+   ],
+   "android": "cup_bronze"
+  },
+  {
+   "name": "CupDiamond",
+   "file": "CupDiamond.png",
+   "w": 371,
+   "h": 360,
+   "transparent": true,
+   "kb": 189,
+   "usedBy": [
+    "referenced in TrophyRoomView"
+   ],
+   "android": "cup_diamond"
+  },
+  {
+   "name": "CupGold",
+   "file": "CupGold.png",
+   "w": 371,
+   "h": 360,
+   "transparent": true,
+   "kb": 137,
+   "usedBy": [
+    "referenced in CelebrationView, TrophyRoomView"
+   ],
+   "android": "cup_gold"
+  },
+  {
+   "name": "CupSilver",
+   "file": "CupSilver.png",
+   "w": 371,
+   "h": 360,
+   "transparent": true,
+   "kb": 145,
+   "usedBy": [
+    "referenced in CelebrationView, TrophyRoomView"
+   ],
+   "android": "cup_silver"
+  },
+  {
+   "name": "DailyBadge",
+   "file": "DailyBadge.png",
+   "w": 252,
+   "h": 219,
+   "transparent": true,
+   "kb": 111,
+   "usedBy": [],
+   "android": "daily_badge"
+  },
+  {
+   "name": "HintCard",
+   "file": "HintCard.png",
+   "w": 912,
+   "h": 501,
+   "transparent": true,
+   "kb": 608,
+   "usedBy": [
+    "referenced in HintPromptView"
+   ],
+   "android": "hint_card"
+  },
+  {
+   "name": "IslandAncient",
+   "file": "IslandAncient.png",
+   "w": 600,
+   "h": 600,
+   "transparent": false,
+   "kb": 826,
+   "usedBy": [
+    "Ancient Kingdom badge (map, Trophy Room, celebration)",
+    "referenced in QuizData"
+   ],
+   "android": "island_ancient"
+  },
+  {
+   "name": "IslandBlossom",
+   "file": "IslandBlossom.png",
+   "w": 600,
+   "h": 600,
+   "transparent": false,
+   "kb": 822,
+   "usedBy": [
+    "Blossom Garden badge (map, Trophy Room, celebration)",
+    "referenced in QuizData"
+   ],
+   "android": "island_blossom"
+  },
+  {
+   "name": "IslandBrain",
+   "file": "IslandBrain.png",
+   "w": 600,
+   "h": 600,
+   "transparent": false,
+   "kb": 785,
+   "usedBy": [
+    "Brain Castle badge (map, Trophy Room, celebration)",
+    "referenced in QuizData"
+   ],
+   "android": "island_brain"
+  },
+  {
+   "name": "IslandChampion",
+   "file": "IslandChampion.png",
+   "w": 600,
+   "h": 600,
+   "transparent": false,
+   "kb": 745,
+   "usedBy": [
+    "Champion's Summit badge (map, Trophy Room, celebration)",
+    "referenced in QuizData"
+   ],
+   "android": "island_champion"
+  },
+  {
+   "name": "IslandDino",
+   "file": "IslandDino.png",
+   "w": 600,
+   "h": 600,
+   "transparent": false,
+   "kb": 730,
+   "usedBy": [
+    "Dino Valley badge (map, Trophy Room, celebration)",
+    "referenced in QuizData"
+   ],
+   "android": "island_dino"
+  },
+  {
+   "name": "IslandExplorer",
+   "file": "IslandExplorer.png",
+   "w": 600,
+   "h": 600,
+   "transparent": false,
+   "kb": 792,
+   "usedBy": [
+    "Explorer's Trail badge (map, Trophy Room, celebration)",
+    "referenced in QuizData"
+   ],
+   "android": "island_explorer"
+  },
+  {
+   "name": "IslandGalaxy",
+   "file": "IslandGalaxy.png",
+   "w": 600,
+   "h": 600,
+   "transparent": true,
+   "kb": 718,
+   "usedBy": [
+    "Galaxy Quest badge (map, Trophy Room, celebration)",
+    "referenced in QuizData"
+   ],
+   "android": "island_galaxy"
+  },
+  {
+   "name": "IslandJungle",
+   "file": "IslandJungle.png",
+   "w": 600,
+   "h": 600,
+   "transparent": false,
+   "kb": 712,
+   "usedBy": [
+    "Jungle Kingdom badge (map, Trophy Room, celebration)",
+    "referenced in QuizData"
+   ],
+   "android": "island_jungle"
+  },
+  {
+   "name": "IslandOcean",
+   "file": "IslandOcean.png",
+   "w": 600,
+   "h": 600,
+   "transparent": false,
+   "kb": 739,
+   "usedBy": [
+    "Ocean Paradise badge (map, Trophy Room, celebration)",
+    "referenced in QuizData"
+   ],
+   "android": "island_ocean"
+  },
+  {
+   "name": "IslandScience",
+   "file": "IslandScience.png",
+   "w": 600,
+   "h": 600,
+   "transparent": false,
+   "kb": 705,
+   "usedBy": [
+    "Science Lab badge (map, Trophy Room, celebration)",
+    "referenced in QuizData"
+   ],
+   "android": "island_science"
+  },
+  {
+   "name": "JewelGem",
+   "file": "JewelGem.png",
+   "w": 240,
+   "h": 180,
+   "transparent": true,
+   "kb": 67,
+   "usedBy": [
+    "referenced in Theme"
+   ],
+   "android": "jewel_gem"
+  },
+  {
+   "name": "LeaveDialog",
+   "file": "LeaveDialog.png",
+   "w": 908,
+   "h": 526,
+   "transparent": true,
+   "kb": 624,
+   "usedBy": [
+    "referenced in ProQuizView"
+   ],
+   "android": "leave_dialog"
+  },
+  {
+   "name": "ProBriefCategory",
+   "file": "ProBriefCategory.png",
+   "w": 852,
+   "h": 1846,
+   "transparent": false,
+   "kb": 2843,
+   "usedBy": [
+    "referenced in ProHubView"
+   ],
+   "android": "pro_brief_category"
+  },
+  {
+   "name": "ProBriefGemsRush",
+   "file": "ProBriefGemsRush.png",
+   "w": 852,
+   "h": 1846,
+   "transparent": false,
+   "kb": 2587,
+   "usedBy": [
+    "referenced in ProHubView"
+   ],
+   "android": "pro_brief_gems_rush"
+  },
+  {
+   "name": "ProBriefLightning",
+   "file": "ProBriefLightning.png",
+   "w": 941,
+   "h": 1671,
+   "transparent": false,
+   "kb": 2211,
+   "usedBy": [
+    "referenced in ProHubView"
+   ],
+   "android": "pro_brief_lightning"
+  },
+  {
+   "name": "ProBriefPerfect",
+   "file": "ProBriefPerfect.png",
+   "w": 941,
+   "h": 1671,
+   "transparent": false,
+   "kb": 2197,
+   "usedBy": [
+    "referenced in ProHubView"
+   ],
+   "android": "pro_brief_perfect"
+  },
+  {
+   "name": "ProBriefTimed",
+   "file": "ProBriefTimed.png",
+   "w": 941,
+   "h": 1671,
+   "transparent": false,
+   "kb": 2135,
+   "usedBy": [
+    "referenced in ProHubView"
+   ],
+   "android": "pro_brief_timed"
+  },
+  {
+   "name": "ProHubScene",
+   "file": "ProHubScene.png",
+   "w": 941,
+   "h": 1672,
+   "transparent": false,
+   "kb": 2430,
+   "usedBy": [
+    "referenced in ProHubView"
+   ],
+   "android": "pro_hub_scene"
+  },
+  {
+   "name": "ProInfoBG",
+   "file": "ProInfoBG.png",
+   "w": 941,
+   "h": 2192,
+   "transparent": false,
+   "kb": 1321,
+   "usedBy": [
+    "referenced in ProUnlockView"
+   ],
+   "android": "pro_info_bg"
+  },
+  {
+   "name": "ProInfoBolt",
+   "file": "ProInfoBolt.png",
+   "w": 130,
+   "h": 120,
+   "transparent": true,
+   "kb": 29,
+   "usedBy": [
+    "referenced in ProUnlockView"
+   ],
+   "android": "pro_info_bolt"
+  },
+  {
+   "name": "ProInfoCuteLabel",
+   "file": "ProInfoCuteLabel.png",
+   "w": 316,
+   "h": 52,
+   "transparent": true,
+   "kb": 30,
+   "usedBy": [
+    "referenced in ProUnlockView"
+   ],
+   "android": "pro_info_cute_label"
+  },
+  {
+   "name": "ProInfoEpicLabel",
+   "file": "ProInfoEpicLabel.png",
+   "w": 262,
+   "h": 52,
+   "transparent": true,
+   "kb": 28,
+   "usedBy": [
+    "referenced in ProUnlockView"
+   ],
+   "android": "pro_info_epic_label"
+  },
+  {
+   "name": "ProInfoHeader",
+   "file": "ProInfoHeader.png",
+   "w": 936,
+   "h": 506,
+   "transparent": true,
+   "kb": 783,
+   "usedBy": [
+    "referenced in ProUnlockView"
+   ],
+   "android": "pro_info_header"
+  },
+  {
+   "name": "ProInfoPalette",
+   "file": "ProInfoPalette.png",
+   "w": 142,
+   "h": 130,
+   "transparent": true,
+   "kb": 37,
+   "usedBy": [
+    "referenced in ProUnlockView"
+   ],
+   "android": "pro_info_palette"
+  },
+  {
+   "name": "ProInfoTab",
+   "file": "ProInfoTab.png",
+   "w": 614,
+   "h": 84,
+   "transparent": true,
+   "kb": 80,
+   "usedBy": [
+    "referenced in ProUnlockView"
+   ],
+   "android": "pro_info_tab"
+  },
+  {
+   "name": "ProModeCategory",
+   "file": "ProModeCategory.png",
+   "w": 88,
+   "h": 82,
+   "transparent": true,
+   "kb": 15,
+   "usedBy": [
+    "referenced in ProUnlockView"
+   ],
+   "android": "pro_mode_category"
+  },
+  {
+   "name": "ProModeGem",
+   "file": "ProModeGem.png",
+   "w": 80,
+   "h": 78,
+   "transparent": true,
+   "kb": 13,
+   "usedBy": [
+    "referenced in ProUnlockView"
+   ],
+   "android": "pro_mode_gem"
+  },
+  {
+   "name": "ProModeLightning",
+   "file": "ProModeLightning.png",
+   "w": 68,
+   "h": 74,
+   "transparent": true,
+   "kb": 11,
+   "usedBy": [
+    "referenced in ProUnlockView"
+   ],
+   "android": "pro_mode_lightning"
+  },
+  {
+   "name": "ProModePerfect",
+   "file": "ProModePerfect.png",
+   "w": 76,
+   "h": 74,
+   "transparent": true,
+   "kb": 11,
+   "usedBy": [
+    "referenced in ProUnlockView"
+   ],
+   "android": "pro_mode_perfect"
+  },
+  {
+   "name": "ProModeTimed",
+   "file": "ProModeTimed.png",
+   "w": 80,
+   "h": 78,
+   "transparent": true,
+   "kb": 15,
+   "usedBy": [
+    "referenced in ProUnlockView"
+   ],
+   "android": "pro_mode_timed"
+  },
+  {
+   "name": "ProPlanBestValue",
+   "file": "ProPlanBestValue.png",
+   "w": 262,
+   "h": 64,
+   "transparent": true,
+   "kb": 26,
+   "usedBy": [
+    "referenced in ProPlansView"
+   ],
+   "android": "pro_plan_best_value"
+  },
+  {
+   "name": "ProPlanChest",
+   "file": "ProPlanChest.png",
+   "w": 160,
+   "h": 137,
+   "transparent": true,
+   "kb": 40,
+   "usedBy": [
+    "referenced in ProPlansView"
+   ],
+   "android": "pro_plan_chest"
+  },
+  {
+   "name": "ProPlanCoins",
+   "file": "ProPlanCoins.png",
+   "w": 112,
+   "h": 94,
+   "transparent": true,
+   "kb": 17,
+   "usedBy": [
+    "referenced in ProPlansView"
+   ],
+   "android": "pro_plan_coins"
+  },
+  {
+   "name": "ProPlanGlobe",
+   "file": "ProPlanGlobe.png",
+   "w": 132,
+   "h": 122,
+   "transparent": true,
+   "kb": 30,
+   "usedBy": [
+    "referenced in ProPlansView"
+   ],
+   "android": "pro_plan_globe"
+  },
+  {
+   "name": "ProPlanPad",
+   "file": "ProPlanPad.png",
+   "w": 106,
+   "h": 80,
+   "transparent": true,
+   "kb": 15,
+   "usedBy": [
+    "referenced in ProPlansView"
+   ],
+   "android": "pro_plan_pad"
+  },
+  {
+   "name": "ProPlanStickers",
+   "file": "ProPlanStickers.png",
+   "w": 210,
+   "h": 133,
+   "transparent": true,
+   "kb": 52,
+   "usedBy": [
+    "referenced in ProPlansView"
+   ],
+   "android": "pro_plan_stickers"
+  },
+  {
+   "name": "ProPlanTrophy",
+   "file": "ProPlanTrophy.png",
+   "w": 140,
+   "h": 135,
+   "transparent": true,
+   "kb": 32,
+   "usedBy": [
+    "referenced in ProPlansView"
+   ],
+   "android": "pro_plan_trophy"
+  },
+  {
+   "name": "ProPlansBG",
+   "file": "ProPlansBG.png",
+   "w": 941,
+   "h": 2192,
+   "transparent": false,
+   "kb": 1386,
+   "usedBy": [
+    "referenced in ProPlansView"
+   ],
+   "android": "pro_plans_bg"
+  },
+  {
+   "name": "ProPlansHeader",
+   "file": "ProPlansHeader.png",
+   "w": 934,
+   "h": 502,
+   "transparent": true,
+   "kb": 798,
+   "usedBy": [
+    "referenced in ProPlansView"
+   ],
+   "android": "pro_plans_header"
+  },
+  {
+   "name": "ProResultBG",
+   "file": "ProResultBG.png",
+   "w": 941,
+   "h": 2192,
+   "transparent": false,
+   "kb": 1705,
+   "usedBy": [
+    "referenced in ResultKit"
+   ],
+   "android": "pro_result_bg"
+  },
+  {
+   "name": "ProResultBanner",
+   "file": "ProResultBanner.png",
+   "w": 842,
+   "h": 172,
+   "transparent": true,
+   "kb": 163,
+   "usedBy": [
+    "referenced in ResultKit"
+   ],
+   "android": "pro_result_banner"
+  },
+  {
+   "name": "ProResultCrest",
+   "file": "ProResultCrest.png",
+   "w": 652,
+   "h": 270,
+   "transparent": true,
+   "kb": 244,
+   "usedBy": [
+    "referenced in ResultKit"
+   ],
+   "android": "pro_result_crest"
+  },
+  {
+   "name": "ProResultStar",
+   "file": "ProResultStar.png",
+   "w": 434,
+   "h": 225,
+   "transparent": true,
+   "kb": 150,
+   "usedBy": [
+    "referenced in ResultKit"
+   ],
+   "android": "pro_result_star"
+  },
+  {
+   "name": "QuizPanel",
+   "file": "QuizPanel.png",
+   "w": 733,
+   "h": 478,
+   "transparent": true,
+   "kb": 484,
+   "usedBy": [
+    "referenced in QuestionPanel"
+   ],
+   "android": "quiz_panel"
+  },
+  {
+   "name": "QuizPillGold",
+   "file": "QuizPillGold.png",
+   "w": 732,
+   "h": 184,
+   "transparent": true,
+   "kb": 156,
+   "usedBy": [
+    "referenced in AnswerButton"
+   ],
+   "android": "quiz_pill_gold"
+  },
+  {
+   "name": "QuizPillPurple",
+   "file": "QuizPillPurple.png",
+   "w": 732,
+   "h": 186,
+   "transparent": true,
+   "kb": 162,
+   "usedBy": [
+    "referenced in AnswerButton"
+   ],
+   "android": "quiz_pill_purple"
+  },
+  {
+   "name": "QuizPillRed",
+   "file": "QuizPillRed.png",
+   "w": 732,
+   "h": 184,
+   "transparent": true,
+   "kb": 157,
+   "usedBy": [
+    "referenced in AnswerButton"
+   ],
+   "android": "quiz_pill_red"
+  },
+  {
+   "name": "QuizPillTeal",
+   "file": "QuizPillTeal.png",
+   "w": 732,
+   "h": 183,
+   "transparent": true,
+   "kb": 163,
+   "usedBy": [
+    "referenced in AnswerButton"
+   ],
+   "android": "quiz_pill_teal"
+  },
+  {
+   "name": "StickerA01",
+   "file": "StickerA01.png",
+   "w": 600,
+   "h": 551,
+   "transparent": true,
+   "kb": 564,
+   "usedBy": [
+    "Sticker \"ancient_c1\" (Ancient Kingdom, cute)"
+   ],
+   "android": "sticker_a01"
+  },
+  {
+   "name": "StickerA02",
+   "file": "StickerA02.png",
+   "w": 600,
+   "h": 546,
+   "transparent": true,
+   "kb": 629,
+   "usedBy": [
+    "Sticker \"ancient_c2\" (Ancient Kingdom, cute)"
+   ],
+   "android": "sticker_a02"
+  },
+  {
+   "name": "StickerA03",
+   "file": "StickerA03.png",
+   "w": 600,
+   "h": 549,
+   "transparent": true,
+   "kb": 656,
+   "usedBy": [
+    "Sticker \"ancient_c3\" (Ancient Kingdom, cute)"
+   ],
+   "android": "sticker_a03"
+  },
+  {
+   "name": "StickerA04",
+   "file": "StickerA04.png",
+   "w": 600,
+   "h": 545,
+   "transparent": true,
+   "kb": 594,
+   "usedBy": [
+    "Sticker \"ancient_c4\" (Ancient Kingdom, cute)"
+   ],
+   "android": "sticker_a04"
+  },
+  {
+   "name": "StickerA05",
+   "file": "StickerA05.png",
+   "w": 600,
+   "h": 542,
+   "transparent": true,
+   "kb": 625,
+   "usedBy": [
+    "Sticker \"ancient_c5\" (Ancient Kingdom, cute)"
+   ],
+   "android": "sticker_a05"
+  },
+  {
+   "name": "StickerA06",
+   "file": "StickerA06.png",
+   "w": 600,
+   "h": 549,
+   "transparent": true,
+   "kb": 580,
+   "usedBy": [
+    "Sticker \"ancient_c6\" (Ancient Kingdom, cute)"
+   ],
+   "android": "sticker_a06"
+  },
+  {
+   "name": "StickerA07",
+   "file": "StickerA07.png",
+   "w": 600,
+   "h": 545,
+   "transparent": true,
+   "kb": 661,
+   "usedBy": [
+    "Sticker \"ancient_c7\" (Ancient Kingdom, cute)"
+   ],
+   "android": "sticker_a07"
+  },
+  {
+   "name": "StickerA08",
+   "file": "StickerA08.png",
+   "w": 600,
+   "h": 541,
+   "transparent": true,
+   "kb": 602,
+   "usedBy": [
+    "Sticker \"ancient_c8\" (Ancient Kingdom, cute)"
+   ],
+   "android": "sticker_a08"
+  },
+  {
+   "name": "StickerA09",
+   "file": "StickerA09.png",
+   "w": 600,
+   "h": 543,
+   "transparent": true,
+   "kb": 564,
+   "usedBy": [
+    "Sticker \"ancient_c9\" (Ancient Kingdom, cute)"
+   ],
+   "android": "sticker_a09"
+  },
+  {
+   "name": "StickerA10",
+   "file": "StickerA10.png",
+   "w": 597,
+   "h": 600,
+   "transparent": true,
+   "kb": 619,
+   "usedBy": [
+    "Sticker \"ancient_c10\" (Ancient Kingdom, cute)"
+   ],
+   "android": "sticker_a10"
+  },
+  {
+   "name": "StickerAE01",
+   "file": "StickerAE01.png",
+   "w": 600,
+   "h": 529,
+   "transparent": true,
+   "kb": 650,
+   "usedBy": [
+    "Sticker \"ancient_e1\" (Ancient Kingdom, epic)"
+   ],
+   "android": "sticker_ae01"
+  },
+  {
+   "name": "StickerAE02",
+   "file": "StickerAE02.png",
+   "w": 550,
+   "h": 600,
+   "transparent": true,
+   "kb": 554,
+   "usedBy": [
+    "Sticker \"ancient_e2\" (Ancient Kingdom, epic)"
+   ],
+   "android": "sticker_ae02"
+  },
+  {
+   "name": "StickerAE03",
+   "file": "StickerAE03.png",
+   "w": 600,
+   "h": 555,
+   "transparent": true,
+   "kb": 622,
+   "usedBy": [
+    "Sticker \"ancient_e3\" (Ancient Kingdom, epic)"
+   ],
+   "android": "sticker_ae03"
+  },
+  {
+   "name": "StickerAE04",
+   "file": "StickerAE04.png",
+   "w": 553,
+   "h": 600,
+   "transparent": true,
+   "kb": 624,
+   "usedBy": [
+    "Sticker \"ancient_e4\" (Ancient Kingdom, epic)"
+   ],
+   "android": "sticker_ae04"
+  },
+  {
+   "name": "StickerAE05",
+   "file": "StickerAE05.png",
+   "w": 555,
+   "h": 600,
+   "transparent": true,
+   "kb": 604,
+   "usedBy": [
+    "Sticker \"ancient_e5\" (Ancient Kingdom, epic)"
+   ],
+   "android": "sticker_ae05"
+  },
+  {
+   "name": "StickerAE06",
+   "file": "StickerAE06.png",
+   "w": 556,
+   "h": 600,
+   "transparent": true,
+   "kb": 705,
+   "usedBy": [
+    "Sticker \"ancient_e6\" (Ancient Kingdom, epic)"
+   ],
+   "android": "sticker_ae06"
+  },
+  {
+   "name": "StickerAE07",
+   "file": "StickerAE07.png",
+   "w": 557,
+   "h": 600,
+   "transparent": true,
+   "kb": 750,
+   "usedBy": [
+    "Sticker \"ancient_e7\" (Ancient Kingdom, epic)"
+   ],
+   "android": "sticker_ae07"
+  },
+  {
+   "name": "StickerAE08",
+   "file": "StickerAE08.png",
+   "w": 600,
+   "h": 500,
+   "transparent": true,
+   "kb": 514,
+   "usedBy": [
+    "Sticker \"ancient_e8\" (Ancient Kingdom, epic)"
+   ],
+   "android": "sticker_ae08"
+  },
+  {
+   "name": "StickerB01",
+   "file": "StickerB01.png",
+   "w": 579,
+   "h": 600,
+   "transparent": true,
+   "kb": 577,
+   "usedBy": [
+    "Sticker \"blossom_c1\" (Blossom Garden, cute)"
+   ],
+   "android": "sticker_b01"
+  },
+  {
+   "name": "StickerB02",
+   "file": "StickerB02.png",
+   "w": 599,
+   "h": 600,
+   "transparent": true,
+   "kb": 580,
+   "usedBy": [
+    "Sticker \"blossom_c2\" (Blossom Garden, cute)"
+   ],
+   "android": "sticker_b02"
+  },
+  {
+   "name": "StickerB03",
+   "file": "StickerB03.png",
+   "w": 600,
+   "h": 565,
+   "transparent": true,
+   "kb": 446,
+   "usedBy": [
+    "Sticker \"blossom_c3\" (Blossom Garden, cute)"
+   ],
+   "android": "sticker_b03"
+  },
+  {
+   "name": "StickerB04",
+   "file": "StickerB04.png",
+   "w": 562,
+   "h": 600,
+   "transparent": true,
+   "kb": 517,
+   "usedBy": [
+    "Sticker \"blossom_c4\" (Blossom Garden, cute)"
+   ],
+   "android": "sticker_b04"
+  },
+  {
+   "name": "StickerB05",
+   "file": "StickerB05.png",
+   "w": 600,
+   "h": 537,
+   "transparent": true,
+   "kb": 439,
+   "usedBy": [
+    "Sticker \"blossom_c5\" (Blossom Garden, cute)"
+   ],
+   "android": "sticker_b05"
+  },
+  {
+   "name": "StickerB06",
+   "file": "StickerB06.png",
+   "w": 600,
+   "h": 591,
+   "transparent": true,
+   "kb": 605,
+   "usedBy": [
+    "Sticker \"blossom_c6\" (Blossom Garden, cute)"
+   ],
+   "android": "sticker_b06"
+  },
+  {
+   "name": "StickerB07",
+   "file": "StickerB07.png",
+   "w": 600,
+   "h": 509,
+   "transparent": true,
+   "kb": 570,
+   "usedBy": [
+    "Sticker \"blossom_c7\" (Blossom Garden, cute)"
+   ],
+   "android": "sticker_b07"
+  },
+  {
+   "name": "StickerB08",
+   "file": "StickerB08.png",
+   "w": 600,
+   "h": 548,
+   "transparent": true,
+   "kb": 628,
+   "usedBy": [
+    "Sticker \"blossom_c8\" (Blossom Garden, cute)"
+   ],
+   "android": "sticker_b08"
+  },
+  {
+   "name": "StickerB09",
+   "file": "StickerB09.png",
+   "w": 600,
+   "h": 522,
+   "transparent": true,
+   "kb": 496,
+   "usedBy": [
+    "Sticker \"blossom_c9\" (Blossom Garden, cute)"
+   ],
+   "android": "sticker_b09"
+  },
+  {
+   "name": "StickerB10",
+   "file": "StickerB10.png",
+   "w": 600,
+   "h": 595,
+   "transparent": true,
+   "kb": 530,
+   "usedBy": [
+    "Sticker \"blossom_c10\" (Blossom Garden, cute)"
+   ],
+   "android": "sticker_b10"
+  },
+  {
+   "name": "StickerB11",
+   "file": "StickerB11.png",
+   "w": 600,
+   "h": 553,
+   "transparent": true,
+   "kb": 490,
+   "usedBy": [
+    "Sticker \"blossom_c11\" (Blossom Garden, cute)"
+   ],
+   "android": "sticker_b11"
+  },
+  {
+   "name": "StickerB12",
+   "file": "StickerB12.png",
+   "w": 565,
+   "h": 600,
+   "transparent": true,
+   "kb": 557,
+   "usedBy": [
+    "Sticker \"blossom_c12\" (Blossom Garden, cute)"
+   ],
+   "android": "sticker_b12"
+  },
+  {
+   "name": "StickerBC01",
+   "file": "StickerBC01.png",
+   "w": 600,
+   "h": 556,
+   "transparent": true,
+   "kb": 501,
+   "usedBy": [
+    "Sticker \"brain_c1\" (Brain Castle, cute)"
+   ],
+   "android": "sticker_bc01"
+  },
+  {
+   "name": "StickerBC02",
+   "file": "StickerBC02.png",
+   "w": 565,
+   "h": 600,
+   "transparent": true,
+   "kb": 490,
+   "usedBy": [
+    "Sticker \"brain_c2\" (Brain Castle, cute)"
+   ],
+   "android": "sticker_bc02"
+  },
+  {
+   "name": "StickerBC03",
+   "file": "StickerBC03.png",
+   "w": 600,
+   "h": 552,
+   "transparent": true,
+   "kb": 548,
+   "usedBy": [
+    "Sticker \"brain_c3\" (Brain Castle, cute)"
+   ],
+   "android": "sticker_bc03"
+  },
+  {
+   "name": "StickerBC04",
+   "file": "StickerBC04.png",
+   "w": 600,
+   "h": 343,
+   "transparent": true,
+   "kb": 349,
+   "usedBy": [
+    "Sticker \"brain_c4\" (Brain Castle, cute)"
+   ],
+   "android": "sticker_bc04"
+  },
+  {
+   "name": "StickerBC05",
+   "file": "StickerBC05.png",
+   "w": 600,
+   "h": 535,
+   "transparent": true,
+   "kb": 516,
+   "usedBy": [
+    "Sticker \"brain_c5\" (Brain Castle, cute)"
+   ],
+   "android": "sticker_bc05"
+  },
+  {
+   "name": "StickerBC06",
+   "file": "StickerBC06.png",
+   "w": 600,
+   "h": 534,
+   "transparent": true,
+   "kb": 455,
+   "usedBy": [
+    "Sticker \"brain_c6\" (Brain Castle, cute)"
+   ],
+   "android": "sticker_bc06"
+  },
+  {
+   "name": "StickerBC07",
+   "file": "StickerBC07.png",
+   "w": 600,
+   "h": 547,
+   "transparent": true,
+   "kb": 558,
+   "usedBy": [
+    "Sticker \"brain_c7\" (Brain Castle, cute)"
+   ],
+   "android": "sticker_bc07"
+  },
+  {
+   "name": "StickerBC08",
+   "file": "StickerBC08.png",
+   "w": 600,
+   "h": 539,
+   "transparent": true,
+   "kb": 518,
+   "usedBy": [
+    "Sticker \"brain_c8\" (Brain Castle, cute)"
+   ],
+   "android": "sticker_bc08"
+  },
+  {
+   "name": "StickerBC09",
+   "file": "StickerBC09.png",
+   "w": 600,
+   "h": 446,
+   "transparent": true,
+   "kb": 527,
+   "usedBy": [
+    "Sticker \"brain_c9\" (Brain Castle, cute)"
+   ],
+   "android": "sticker_bc09"
+  },
+  {
+   "name": "StickerBC10",
+   "file": "StickerBC10.png",
+   "w": 600,
+   "h": 540,
+   "transparent": true,
+   "kb": 490,
+   "usedBy": [
+    "Sticker \"brain_c10\" (Brain Castle, cute)"
+   ],
+   "android": "sticker_bc10"
+  },
+  {
+   "name": "StickerBCE01",
+   "file": "StickerBCE01.png",
+   "w": 600,
+   "h": 532,
+   "transparent": true,
+   "kb": 625,
+   "usedBy": [
+    "Sticker \"brain_e1\" (Brain Castle, epic)"
+   ],
+   "android": "sticker_bce01"
+  },
+  {
+   "name": "StickerBCE02",
+   "file": "StickerBCE02.png",
+   "w": 600,
+   "h": 551,
+   "transparent": true,
+   "kb": 611,
+   "usedBy": [
+    "Sticker \"brain_e2\" (Brain Castle, epic)"
+   ],
+   "android": "sticker_bce02"
+  },
+  {
+   "name": "StickerBCE03",
+   "file": "StickerBCE03.png",
+   "w": 600,
+   "h": 560,
+   "transparent": true,
+   "kb": 576,
+   "usedBy": [
+    "Sticker \"brain_e3\" (Brain Castle, epic)"
+   ],
+   "android": "sticker_bce03"
+  },
+  {
+   "name": "StickerBCE04",
+   "file": "StickerBCE04.png",
+   "w": 600,
+   "h": 537,
+   "transparent": true,
+   "kb": 580,
+   "usedBy": [
+    "Sticker \"brain_e4\" (Brain Castle, epic)"
+   ],
+   "android": "sticker_bce04"
+  },
+  {
+   "name": "StickerBCE05",
+   "file": "StickerBCE05.png",
+   "w": 600,
+   "h": 546,
+   "transparent": true,
+   "kb": 638,
+   "usedBy": [
+    "Sticker \"brain_e5\" (Brain Castle, epic)"
+   ],
+   "android": "sticker_bce05"
+  },
+  {
+   "name": "StickerBE01",
+   "file": "StickerBE01.png",
+   "w": 600,
+   "h": 597,
+   "transparent": true,
+   "kb": 615,
+   "usedBy": [
+    "Sticker \"blossom_e1\" (Blossom Garden, epic)"
+   ],
+   "android": "sticker_be01"
+  },
+  {
+   "name": "StickerBE02",
+   "file": "StickerBE02.png",
+   "w": 600,
+   "h": 495,
+   "transparent": true,
+   "kb": 540,
+   "usedBy": [
+    "Sticker \"blossom_e2\" (Blossom Garden, epic)"
+   ],
+   "android": "sticker_be02"
+  },
+  {
+   "name": "StickerBE03",
+   "file": "StickerBE03.png",
+   "w": 600,
+   "h": 584,
+   "transparent": true,
+   "kb": 550,
+   "usedBy": [
+    "Sticker \"blossom_e3\" (Blossom Garden, epic)"
+   ],
+   "android": "sticker_be03"
+  },
+  {
+   "name": "StickerBE04",
+   "file": "StickerBE04.png",
+   "w": 475,
+   "h": 600,
+   "transparent": true,
+   "kb": 505,
+   "usedBy": [
+    "Sticker \"blossom_e4\" (Blossom Garden, epic)"
+   ],
+   "android": "sticker_be04"
+  },
+  {
+   "name": "StickerBE05",
+   "file": "StickerBE05.png",
+   "w": 600,
+   "h": 550,
+   "transparent": true,
+   "kb": 732,
+   "usedBy": [
+    "Sticker \"blossom_e5\" (Blossom Garden, epic)"
+   ],
+   "android": "sticker_be05"
+  },
+  {
+   "name": "StickerBE06",
+   "file": "StickerBE06.png",
+   "w": 600,
+   "h": 500,
+   "transparent": true,
+   "kb": 505,
+   "usedBy": [
+    "Sticker \"blossom_e6\" (Blossom Garden, epic)"
+   ],
+   "android": "sticker_be06"
+  },
+  {
+   "name": "StickerBE07",
+   "file": "StickerBE07.png",
+   "w": 594,
+   "h": 600,
+   "transparent": true,
+   "kb": 626,
+   "usedBy": [
+    "Sticker \"blossom_e7\" (Blossom Garden, epic)"
+   ],
+   "android": "sticker_be07"
+  },
+  {
+   "name": "StickerBE08",
+   "file": "StickerBE08.png",
+   "w": 600,
+   "h": 504,
+   "transparent": true,
+   "kb": 568,
+   "usedBy": [
+    "Sticker \"blossom_e8\" (Blossom Garden, epic)"
+   ],
+   "android": "sticker_be08"
+  },
+  {
+   "name": "StickerBE09",
+   "file": "StickerBE09.png",
+   "w": 600,
+   "h": 520,
+   "transparent": true,
+   "kb": 516,
+   "usedBy": [
+    "Sticker \"blossom_e9\" (Blossom Garden, epic)"
+   ],
+   "android": "sticker_be09"
+  },
+  {
+   "name": "StickerBE10",
+   "file": "StickerBE10.png",
+   "w": 585,
+   "h": 600,
+   "transparent": true,
+   "kb": 594,
+   "usedBy": [
+    "Sticker \"blossom_e10\" (Blossom Garden, epic)"
+   ],
+   "android": "sticker_be10"
+  },
+  {
+   "name": "StickerBookCover",
+   "file": "StickerBookCover.png",
+   "w": 320,
+   "h": 320,
+   "transparent": true,
+   "kb": 211,
+   "usedBy": [
+    "referenced in StickerBook"
+   ],
+   "android": "sticker_book_cover"
+  },
+  {
+   "name": "StickerC01",
+   "file": "StickerC01.png",
+   "w": 264,
+   "h": 300,
+   "transparent": true,
+   "kb": 145,
+   "usedBy": [
+    "Sticker \"animal_c1\" (Animal Kingdom, cute)"
+   ],
+   "android": "sticker_c01"
+  },
+  {
+   "name": "StickerC02",
+   "file": "StickerC02.png",
+   "w": 245,
+   "h": 300,
+   "transparent": true,
+   "kb": 146,
+   "usedBy": [
+    "Sticker \"animal_c2\" (Animal Kingdom, cute)"
+   ],
+   "android": "sticker_c02"
+  },
+  {
+   "name": "StickerC03",
+   "file": "StickerC03.png",
+   "w": 300,
+   "h": 240,
+   "transparent": true,
+   "kb": 109,
+   "usedBy": [],
+   "android": "sticker_c03"
+  },
+  {
+   "name": "StickerC04",
+   "file": "StickerC04.png",
+   "w": 287,
+   "h": 300,
+   "transparent": true,
+   "kb": 164,
+   "usedBy": [
+    "Sticker \"animal_c4\" (Animal Kingdom, cute)"
+   ],
+   "android": "sticker_c04"
+  },
+  {
+   "name": "StickerC05",
+   "file": "StickerC05.png",
+   "w": 202,
+   "h": 300,
+   "transparent": true,
+   "kb": 107,
+   "usedBy": [
+    "Sticker \"animal_c5\" (Animal Kingdom, cute)"
+   ],
+   "android": "sticker_c05"
+  },
+  {
+   "name": "StickerC06",
+   "file": "StickerC06.png",
+   "w": 260,
+   "h": 300,
+   "transparent": true,
+   "kb": 136,
+   "usedBy": [
+    "Sticker \"animal_c6\" (Animal Kingdom, cute)"
+   ],
+   "android": "sticker_c06"
+  },
+  {
+   "name": "StickerC07",
+   "file": "StickerC07.png",
+   "w": 273,
+   "h": 300,
+   "transparent": true,
+   "kb": 119,
+   "usedBy": [],
+   "android": "sticker_c07"
+  },
+  {
+   "name": "StickerC08",
+   "file": "StickerC08.png",
+   "w": 250,
+   "h": 300,
+   "transparent": true,
+   "kb": 136,
+   "usedBy": [
+    "Sticker \"animal_c8\" (Animal Kingdom, cute)"
+   ],
+   "android": "sticker_c08"
+  },
+  {
+   "name": "StickerC09",
+   "file": "StickerC09.png",
+   "w": 263,
+   "h": 300,
+   "transparent": true,
+   "kb": 151,
+   "usedBy": [
+    "Sticker \"animal_c9\" (Animal Kingdom, cute)"
+   ],
+   "android": "sticker_c09"
+  },
+  {
+   "name": "StickerC10",
+   "file": "StickerC10.png",
+   "w": 300,
+   "h": 214,
+   "transparent": true,
+   "kb": 102,
+   "usedBy": [],
+   "android": "sticker_c10"
+  },
+  {
+   "name": "StickerC11",
+   "file": "StickerC11.png",
+   "w": 152,
+   "h": 181,
+   "transparent": true,
+   "kb": 54,
+   "usedBy": [
+    "Sticker \"animal_c11\" (Animal Kingdom, cute)"
+   ],
+   "android": "sticker_c11"
+  },
+  {
+   "name": "StickerC12",
+   "file": "StickerC12.png",
+   "w": 146,
+   "h": 180,
+   "transparent": true,
+   "kb": 56,
+   "usedBy": [
+    "Sticker \"animal_c12\" (Animal Kingdom, cute)"
+   ],
+   "android": "sticker_c12"
+  },
+  {
+   "name": "StickerC13",
+   "file": "StickerC13.png",
+   "w": 151,
+   "h": 175,
+   "transparent": true,
+   "kb": 56,
+   "usedBy": [
+    "Sticker \"animal_c13\" (Animal Kingdom, cute)"
+   ],
+   "android": "sticker_c13"
+  },
+  {
+   "name": "StickerC14",
+   "file": "StickerC14.png",
+   "w": 140,
+   "h": 185,
+   "transparent": true,
+   "kb": 56,
+   "usedBy": [],
+   "android": "sticker_c14"
+  },
+  {
+   "name": "StickerC15",
+   "file": "StickerC15.png",
+   "w": 108,
+   "h": 164,
+   "transparent": true,
+   "kb": 39,
+   "usedBy": [],
+   "android": "sticker_c15"
+  },
+  {
+   "name": "StickerC16",
+   "file": "StickerC16.png",
+   "w": 98,
+   "h": 171,
+   "transparent": true,
+   "kb": 34,
+   "usedBy": [],
+   "android": "sticker_c16"
+  },
+  {
+   "name": "StickerC17",
+   "file": "StickerC17.png",
+   "w": 96,
+   "h": 160,
+   "transparent": true,
+   "kb": 31,
+   "usedBy": [],
+   "android": "sticker_c17"
+  },
+  {
+   "name": "StickerC18",
+   "file": "StickerC18.png",
+   "w": 141,
+   "h": 166,
+   "transparent": true,
+   "kb": 48,
+   "usedBy": [],
+   "android": "sticker_c18"
+  },
+  {
+   "name": "StickerC19",
+   "file": "StickerC19.png",
+   "w": 150,
+   "h": 169,
+   "transparent": true,
+   "kb": 51,
+   "usedBy": [],
+   "android": "sticker_c19"
+  },
+  {
+   "name": "StickerC20",
+   "file": "StickerC20.png",
+   "w": 152,
+   "h": 177,
+   "transparent": true,
+   "kb": 51,
+   "usedBy": [],
+   "android": "sticker_c20"
+  },
+  {
+   "name": "StickerCS01",
+   "file": "StickerCS01.png",
+   "w": 515,
+   "h": 600,
+   "transparent": true,
+   "kb": 476,
+   "usedBy": [
+    "Sticker \"champion_c1\" (Champion's Summit, cute)"
+   ],
+   "android": "sticker_cs01"
+  },
+  {
+   "name": "StickerCS02",
+   "file": "StickerCS02.png",
+   "w": 589,
+   "h": 600,
+   "transparent": true,
+   "kb": 450,
+   "usedBy": [
+    "Sticker \"champion_c2\" (Champion's Summit, cute)"
+   ],
+   "android": "sticker_cs02"
+  },
+  {
+   "name": "StickerCS03",
+   "file": "StickerCS03.png",
+   "w": 590,
+   "h": 600,
+   "transparent": true,
+   "kb": 375,
+   "usedBy": [
+    "Sticker \"champion_c3\" (Champion's Summit, cute)"
+   ],
+   "android": "sticker_cs03"
+  },
+  {
+   "name": "StickerCS04",
+   "file": "StickerCS04.png",
+   "w": 550,
+   "h": 600,
+   "transparent": true,
+   "kb": 386,
+   "usedBy": [
+    "Sticker \"champion_c4\" (Champion's Summit, cute)"
+   ],
+   "android": "sticker_cs04"
+  },
+  {
+   "name": "StickerCS05",
+   "file": "StickerCS05.png",
+   "w": 448,
+   "h": 600,
+   "transparent": true,
+   "kb": 347,
+   "usedBy": [
+    "Sticker \"champion_c5\" (Champion's Summit, cute)"
+   ],
+   "android": "sticker_cs05"
+  },
+  {
+   "name": "StickerCS06",
+   "file": "StickerCS06.png",
+   "w": 570,
+   "h": 600,
+   "transparent": true,
+   "kb": 471,
+   "usedBy": [
+    "Sticker \"champion_c6\" (Champion's Summit, cute)"
+   ],
+   "android": "sticker_cs06"
+  },
+  {
+   "name": "StickerCS07",
+   "file": "StickerCS07.png",
+   "w": 599,
+   "h": 600,
+   "transparent": true,
+   "kb": 464,
+   "usedBy": [
+    "Sticker \"champion_c7\" (Champion's Summit, cute)"
+   ],
+   "android": "sticker_cs07"
+  },
+  {
+   "name": "StickerCS08",
+   "file": "StickerCS08.png",
+   "w": 429,
+   "h": 600,
+   "transparent": true,
+   "kb": 403,
+   "usedBy": [
+    "Sticker \"champion_c8\" (Champion's Summit, cute)"
+   ],
+   "android": "sticker_cs08"
+  },
+  {
+   "name": "StickerCS09",
+   "file": "StickerCS09.png",
+   "w": 503,
+   "h": 600,
+   "transparent": true,
+   "kb": 468,
+   "usedBy": [
+    "Sticker \"champion_c9\" (Champion's Summit, cute)"
+   ],
+   "android": "sticker_cs09"
+  },
+  {
+   "name": "StickerCS11",
+   "file": "StickerCS11.png",
+   "w": 600,
+   "h": 545,
+   "transparent": true,
+   "kb": 336,
+   "usedBy": [
+    "Sticker \"champion_c11\" (Champion's Summit, cute)"
+   ],
+   "android": "sticker_cs11"
+  },
+  {
+   "name": "StickerCS12",
+   "file": "StickerCS12.png",
+   "w": 553,
+   "h": 600,
+   "transparent": true,
+   "kb": 451,
+   "usedBy": [
+    "Sticker \"champion_c12\" (Champion's Summit, cute)"
+   ],
+   "android": "sticker_cs12"
+  },
+  {
+   "name": "StickerCS13",
+   "file": "StickerCS13.png",
+   "w": 600,
+   "h": 580,
+   "transparent": true,
+   "kb": 369,
+   "usedBy": [
+    "Sticker \"champion_c13\" (Champion's Summit, cute)"
+   ],
+   "android": "sticker_cs13"
+  },
+  {
+   "name": "StickerCSE01",
+   "file": "StickerCSE01.png",
+   "w": 600,
+   "h": 522,
+   "transparent": true,
+   "kb": 438,
+   "usedBy": [
+    "Sticker \"champion_e1\" (Champion's Summit, epic)"
+   ],
+   "android": "sticker_cse01"
+  },
+  {
+   "name": "StickerCSE02",
+   "file": "StickerCSE02.png",
+   "w": 600,
+   "h": 405,
+   "transparent": true,
+   "kb": 299,
+   "usedBy": [
+    "Sticker \"champion_e2\" (Champion's Summit, epic)"
+   ],
+   "android": "sticker_cse02"
+  },
+  {
+   "name": "StickerCSE03",
+   "file": "StickerCSE03.png",
+   "w": 600,
+   "h": 530,
+   "transparent": true,
+   "kb": 395,
+   "usedBy": [
+    "Sticker \"champion_e3\" (Champion's Summit, epic)"
+   ],
+   "android": "sticker_cse03"
+  },
+  {
+   "name": "StickerCSE04",
+   "file": "StickerCSE04.png",
+   "w": 600,
+   "h": 556,
+   "transparent": true,
+   "kb": 529,
+   "usedBy": [
+    "Sticker \"champion_e4\" (Champion's Summit, epic)"
+   ],
+   "android": "sticker_cse04"
+  },
+  {
+   "name": "StickerCSE05",
+   "file": "StickerCSE05.png",
+   "w": 600,
+   "h": 565,
+   "transparent": true,
+   "kb": 447,
+   "usedBy": [
+    "Sticker \"champion_e5\" (Champion's Summit, epic)"
+   ],
+   "android": "sticker_cse05"
+  },
+  {
+   "name": "StickerCSE06",
+   "file": "StickerCSE06.png",
+   "w": 600,
+   "h": 600,
+   "transparent": true,
+   "kb": 395,
+   "usedBy": [
+    "Sticker \"champion_e6\" (Champion's Summit, epic)"
+   ],
+   "android": "sticker_cse06"
+  },
+  {
+   "name": "StickerCSE07",
+   "file": "StickerCSE07.png",
+   "w": 600,
+   "h": 548,
+   "transparent": true,
+   "kb": 402,
+   "usedBy": [
+    "Sticker \"champion_e7\" (Champion's Summit, epic)"
+   ],
+   "android": "sticker_cse07"
+  },
+  {
+   "name": "StickerCSE08",
+   "file": "StickerCSE08.png",
+   "w": 600,
+   "h": 548,
+   "transparent": true,
+   "kb": 531,
+   "usedBy": [
+    "Sticker \"champion_e8\" (Champion's Summit, epic)"
+   ],
+   "android": "sticker_cse08"
+  },
+  {
+   "name": "StickerCSE09",
+   "file": "StickerCSE09.png",
+   "w": 600,
+   "h": 555,
+   "transparent": true,
+   "kb": 454,
+   "usedBy": [
+    "Sticker \"champion_e9\" (Champion's Summit, epic)"
+   ],
+   "android": "sticker_cse09"
+  },
+  {
+   "name": "StickerCSE10",
+   "file": "StickerCSE10.png",
+   "w": 600,
+   "h": 527,
+   "transparent": true,
+   "kb": 453,
+   "usedBy": [
+    "Sticker \"champion_e10\" (Champion's Summit, epic)"
+   ],
+   "android": "sticker_cse10"
+  },
+  {
+   "name": "StickerD01",
+   "file": "StickerD01.png",
+   "w": 600,
+   "h": 548,
+   "transparent": true,
+   "kb": 503,
+   "usedBy": [
+    "Sticker \"dino_c1\" (Dino Valley, cute)"
+   ],
+   "android": "sticker_d01"
+  },
+  {
+   "name": "StickerD02",
+   "file": "StickerD02.png",
+   "w": 600,
+   "h": 548,
+   "transparent": true,
+   "kb": 420,
+   "usedBy": [
+    "Sticker \"dino_c2\" (Dino Valley, cute)"
+   ],
+   "android": "sticker_d02"
+  },
+  {
+   "name": "StickerD03",
+   "file": "StickerD03.png",
+   "w": 600,
+   "h": 548,
+   "transparent": true,
+   "kb": 487,
+   "usedBy": [
+    "Sticker \"dino_c3\" (Dino Valley, cute)"
+   ],
+   "android": "sticker_d03"
+  },
+  {
+   "name": "StickerD04",
+   "file": "StickerD04.png",
+   "w": 600,
+   "h": 553,
+   "transparent": true,
+   "kb": 533,
+   "usedBy": [
+    "Sticker \"dino_c4\" (Dino Valley, cute)"
+   ],
+   "android": "sticker_d04"
+  },
+  {
+   "name": "StickerD05",
+   "file": "StickerD05.png",
+   "w": 600,
+   "h": 548,
+   "transparent": true,
+   "kb": 456,
+   "usedBy": [
+    "Sticker \"dino_c5\" (Dino Valley, cute)"
+   ],
+   "android": "sticker_d05"
+  },
+  {
+   "name": "StickerD06",
+   "file": "StickerD06.png",
+   "w": 600,
+   "h": 534,
+   "transparent": true,
+   "kb": 302,
+   "usedBy": [
+    "Sticker \"dino_c6\" (Dino Valley, cute)"
+   ],
+   "android": "sticker_d06"
+  },
+  {
+   "name": "StickerD07",
+   "file": "StickerD07.png",
+   "w": 534,
+   "h": 600,
+   "transparent": true,
+   "kb": 403,
+   "usedBy": [
+    "Sticker \"dino_c7\" (Dino Valley, cute)"
+   ],
+   "android": "sticker_d07"
+  },
+  {
+   "name": "StickerDE01",
+   "file": "StickerDE01.png",
+   "w": 600,
+   "h": 544,
+   "transparent": true,
+   "kb": 635,
+   "usedBy": [
+    "Sticker \"dino_e1\" (Dino Valley, epic)"
+   ],
+   "android": "sticker_de01"
+  },
+  {
+   "name": "StickerDE02",
+   "file": "StickerDE02.png",
+   "w": 600,
+   "h": 550,
+   "transparent": true,
+   "kb": 631,
+   "usedBy": [
+    "Sticker \"dino_e2\" (Dino Valley, epic)"
+   ],
+   "android": "sticker_de02"
+  },
+  {
+   "name": "StickerDE03",
+   "file": "StickerDE03.png",
+   "w": 600,
+   "h": 548,
+   "transparent": true,
+   "kb": 593,
+   "usedBy": [
+    "Sticker \"dino_e3\" (Dino Valley, epic)"
+   ],
+   "android": "sticker_de03"
+  },
+  {
+   "name": "StickerDE04",
+   "file": "StickerDE04.png",
+   "w": 600,
+   "h": 551,
+   "transparent": true,
+   "kb": 568,
+   "usedBy": [
+    "Sticker \"dino_e4\" (Dino Valley, epic)"
+   ],
+   "android": "sticker_de04"
+  },
+  {
+   "name": "StickerDE05",
+   "file": "StickerDE05.png",
+   "w": 600,
+   "h": 548,
+   "transparent": true,
+   "kb": 604,
+   "usedBy": [
+    "Sticker \"dino_e5\" (Dino Valley, epic)"
+   ],
+   "android": "sticker_de05"
+  },
+  {
+   "name": "StickerDE06",
+   "file": "StickerDE06.png",
+   "w": 600,
+   "h": 549,
+   "transparent": true,
+   "kb": 560,
+   "usedBy": [
+    "Sticker \"dino_e6\" (Dino Valley, epic)"
+   ],
+   "android": "sticker_de06"
+  },
+  {
+   "name": "StickerDE07",
+   "file": "StickerDE07.png",
+   "w": 600,
+   "h": 542,
+   "transparent": true,
+   "kb": 518,
+   "usedBy": [
+    "Sticker \"dino_e7\" (Dino Valley, epic)"
+   ],
+   "android": "sticker_de07"
+  },
+  {
+   "name": "StickerDE08",
+   "file": "StickerDE08.png",
+   "w": 598,
+   "h": 539,
+   "transparent": true,
+   "kb": 377,
+   "usedBy": [
+    "Sticker \"dino_e8\" (Dino Valley, epic)"
+   ],
+   "android": "sticker_de08"
+  },
+  {
+   "name": "StickerE01",
+   "file": "StickerE01.png",
+   "w": 150,
+   "h": 187,
+   "transparent": true,
+   "kb": 72,
+   "usedBy": [],
+   "android": "sticker_e01"
+  },
+  {
+   "name": "StickerE02",
+   "file": "StickerE02.png",
+   "w": 140,
+   "h": 177,
+   "transparent": true,
+   "kb": 66,
+   "usedBy": [],
+   "android": "sticker_e02"
+  },
+  {
+   "name": "StickerE03",
+   "file": "StickerE03.png",
+   "w": 129,
+   "h": 185,
+   "transparent": true,
+   "kb": 58,
+   "usedBy": [],
+   "android": "sticker_e03"
+  },
+  {
+   "name": "StickerE04",
+   "file": "StickerE04.png",
+   "w": 120,
+   "h": 183,
+   "transparent": true,
+   "kb": 57,
+   "usedBy": [],
+   "android": "sticker_e04"
+  },
+  {
+   "name": "StickerE05",
+   "file": "StickerE05.png",
+   "w": 103,
+   "h": 189,
+   "transparent": true,
+   "kb": 47,
+   "usedBy": [],
+   "android": "sticker_e05"
+  },
+  {
+   "name": "StickerE06",
+   "file": "StickerE06.png",
+   "w": 101,
+   "h": 190,
+   "transparent": true,
+   "kb": 49,
+   "usedBy": [],
+   "android": "sticker_e06"
+  },
+  {
+   "name": "StickerE07",
+   "file": "StickerE07.png",
+   "w": 152,
+   "h": 192,
+   "transparent": true,
+   "kb": 72,
+   "usedBy": [],
+   "android": "sticker_e07"
+  },
+  {
+   "name": "StickerE08",
+   "file": "StickerE08.png",
+   "w": 87,
+   "h": 190,
+   "transparent": true,
+   "kb": 40,
+   "usedBy": [],
+   "android": "sticker_e08"
+  },
+  {
+   "name": "StickerE09",
+   "file": "StickerE09.png",
+   "w": 154,
+   "h": 189,
+   "transparent": true,
+   "kb": 71,
+   "usedBy": [],
+   "android": "sticker_e09"
+  },
+  {
+   "name": "StickerE10",
+   "file": "StickerE10.png",
+   "w": 154,
+   "h": 168,
+   "transparent": true,
+   "kb": 66,
+   "usedBy": [],
+   "android": "sticker_e10"
+  },
+  {
+   "name": "StickerE11",
+   "file": "StickerE11.png",
+   "w": 147,
+   "h": 196,
+   "transparent": true,
+   "kb": 72,
+   "usedBy": [],
+   "android": "sticker_e11"
+  },
+  {
+   "name": "StickerE12",
+   "file": "StickerE12.png",
+   "w": 133,
+   "h": 192,
+   "transparent": true,
+   "kb": 67,
+   "usedBy": [],
+   "android": "sticker_e12"
+  },
+  {
+   "name": "StickerE13",
+   "file": "StickerE13.png",
+   "w": 152,
+   "h": 149,
+   "transparent": true,
+   "kb": 57,
+   "usedBy": [],
+   "android": "sticker_e13"
+  },
+  {
+   "name": "StickerE14",
+   "file": "StickerE14.png",
+   "w": 149,
+   "h": 190,
+   "transparent": true,
+   "kb": 73,
+   "usedBy": [],
+   "android": "sticker_e14"
+  },
+  {
+   "name": "StickerE15",
+   "file": "StickerE15.png",
+   "w": 138,
+   "h": 185,
+   "transparent": true,
+   "kb": 63,
+   "usedBy": [],
+   "android": "sticker_e15"
+  },
+  {
+   "name": "StickerE16",
+   "file": "StickerE16.png",
+   "w": 149,
+   "h": 195,
+   "transparent": true,
+   "kb": 70,
+   "usedBy": [],
+   "android": "sticker_e16"
+  },
+  {
+   "name": "StickerE17",
+   "file": "StickerE17.png",
+   "w": 126,
+   "h": 198,
+   "transparent": true,
+   "kb": 63,
+   "usedBy": [],
+   "android": "sticker_e17"
+  },
+  {
+   "name": "StickerE18",
+   "file": "StickerE18.png",
+   "w": 131,
+   "h": 198,
+   "transparent": true,
+   "kb": 63,
+   "usedBy": [
+    "Sticker \"animal_e18\" (Animal Kingdom, epic)"
+   ],
+   "android": "sticker_e18"
+  },
+  {
+   "name": "StickerE19",
+   "file": "StickerE19.png",
+   "w": 149,
+   "h": 199,
+   "transparent": true,
+   "kb": 73,
+   "usedBy": [
+    "Sticker \"animal_e19\" (Animal Kingdom, epic)"
+   ],
+   "android": "sticker_e19"
+  },
+  {
+   "name": "StickerE20",
+   "file": "StickerE20.png",
+   "w": 153,
+   "h": 198,
+   "transparent": true,
+   "kb": 70,
+   "usedBy": [
+    "Sticker \"animal_e20\" (Animal Kingdom, epic)"
+   ],
+   "android": "sticker_e20"
+  },
+  {
+   "name": "StickerE21",
+   "file": "StickerE21.png",
+   "w": 260,
+   "h": 300,
+   "transparent": true,
+   "kb": 145,
+   "usedBy": [
+    "Sticker \"animal_e21\" (Animal Kingdom, epic)"
+   ],
+   "android": "sticker_e21"
+  },
+  {
+   "name": "StickerE22",
+   "file": "StickerE22.png",
+   "w": 300,
+   "h": 290,
+   "transparent": true,
+   "kb": 172,
+   "usedBy": [
+    "Sticker \"animal_e22\" (Animal Kingdom, epic)"
+   ],
+   "android": "sticker_e22"
+  },
+  {
+   "name": "StickerE23",
+   "file": "StickerE23.png",
+   "w": 204,
+   "h": 300,
+   "transparent": true,
+   "kb": 130,
+   "usedBy": [
+    "Sticker \"animal_e23\" (Animal Kingdom, epic)"
+   ],
+   "android": "sticker_e23"
+  },
+  {
+   "name": "StickerG01",
+   "file": "StickerG01.png",
+   "w": 305,
+   "h": 320,
+   "transparent": true,
+   "kb": 183,
+   "usedBy": [
+    "Sticker \"galaxy_c1\" (Galaxy Quest, cute)"
+   ],
+   "android": "sticker_g01"
+  },
+  {
+   "name": "StickerG02",
+   "file": "StickerG02.png",
+   "w": 320,
+   "h": 226,
+   "transparent": true,
+   "kb": 135,
+   "usedBy": [
+    "Sticker \"galaxy_c2\" (Galaxy Quest, cute)"
+   ],
+   "android": "sticker_g02"
+  },
+  {
+   "name": "StickerG03",
+   "file": "StickerG03.png",
+   "w": 320,
+   "h": 302,
+   "transparent": true,
+   "kb": 169,
+   "usedBy": [
+    "Sticker \"galaxy_c3\" (Galaxy Quest, cute)"
+   ],
+   "android": "sticker_g03"
+  },
+  {
+   "name": "StickerG04",
+   "file": "StickerG04.png",
+   "w": 320,
+   "h": 300,
+   "transparent": true,
+   "kb": 169,
+   "usedBy": [
+    "Sticker \"galaxy_c4\" (Galaxy Quest, cute)"
+   ],
+   "android": "sticker_g04"
+  },
+  {
+   "name": "StickerG05",
+   "file": "StickerG05.png",
+   "w": 298,
+   "h": 320,
+   "transparent": true,
+   "kb": 166,
+   "usedBy": [
+    "Sticker \"galaxy_c5\" (Galaxy Quest, cute)"
+   ],
+   "android": "sticker_g05"
+  },
+  {
+   "name": "StickerGE01",
+   "file": "StickerGE01.png",
+   "w": 600,
+   "h": 389,
+   "transparent": true,
+   "kb": 450,
+   "usedBy": [
+    "Sticker \"galaxy_e1\" (Galaxy Quest, epic)"
+   ],
+   "android": "sticker_ge01"
+  },
+  {
+   "name": "StickerGE02",
+   "file": "StickerGE02.png",
+   "w": 600,
+   "h": 429,
+   "transparent": true,
+   "kb": 484,
+   "usedBy": [
+    "Sticker \"galaxy_e2\" (Galaxy Quest, epic)"
+   ],
+   "android": "sticker_ge02"
+  },
+  {
+   "name": "StickerGE03",
+   "file": "StickerGE03.png",
+   "w": 600,
+   "h": 471,
+   "transparent": true,
+   "kb": 550,
+   "usedBy": [
+    "Sticker \"galaxy_e3\" (Galaxy Quest, epic)"
+   ],
+   "android": "sticker_ge03"
+  },
+  {
+   "name": "StickerGE04",
+   "file": "StickerGE04.png",
+   "w": 600,
+   "h": 400,
+   "transparent": true,
+   "kb": 604,
+   "usedBy": [
+    "Sticker \"galaxy_e4\" (Galaxy Quest, epic)"
+   ],
+   "android": "sticker_ge04"
+  },
+  {
+   "name": "StickerGE05",
+   "file": "StickerGE05.png",
+   "w": 600,
+   "h": 513,
+   "transparent": true,
+   "kb": 478,
+   "usedBy": [
+    "Sticker \"galaxy_e5\" (Galaxy Quest, epic)"
+   ],
+   "android": "sticker_ge05"
+  },
+  {
+   "name": "StickerGE06",
+   "file": "StickerGE06.png",
+   "w": 600,
+   "h": 449,
+   "transparent": true,
+   "kb": 454,
+   "usedBy": [
+    "Sticker \"galaxy_e6\" (Galaxy Quest, epic)"
+   ],
+   "android": "sticker_ge06"
+  },
+  {
+   "name": "StickerGE07",
+   "file": "StickerGE07.png",
+   "w": 600,
+   "h": 586,
+   "transparent": true,
+   "kb": 428,
+   "usedBy": [
+    "Sticker \"galaxy_e7\" (Galaxy Quest, epic)"
+   ],
+   "android": "sticker_ge07"
+  },
+  {
+   "name": "StickerGE08",
+   "file": "StickerGE08.png",
+   "w": 572,
+   "h": 600,
+   "transparent": true,
+   "kb": 425,
+   "usedBy": [
+    "Sticker \"galaxy_e8\" (Galaxy Quest, epic)"
+   ],
+   "android": "sticker_ge08"
+  },
+  {
+   "name": "StickerGE09",
+   "file": "StickerGE09.png",
+   "w": 600,
+   "h": 470,
+   "transparent": true,
+   "kb": 387,
+   "usedBy": [
+    "Sticker \"galaxy_e9\" (Galaxy Quest, epic)"
+   ],
+   "android": "sticker_ge09"
+  },
+  {
+   "name": "StickerGE10",
+   "file": "StickerGE10.png",
+   "w": 600,
+   "h": 597,
+   "transparent": true,
+   "kb": 454,
+   "usedBy": [
+    "Sticker \"galaxy_e10\" (Galaxy Quest, epic)"
+   ],
+   "android": "sticker_ge10"
+  },
+  {
+   "name": "StickerGE11",
+   "file": "StickerGE11.png",
+   "w": 600,
+   "h": 537,
+   "transparent": true,
+   "kb": 218,
+   "usedBy": [
+    "Sticker \"galaxy_e11\" (Galaxy Quest, epic)"
+   ],
+   "android": "sticker_ge11"
+  },
+  {
+   "name": "StickerO01",
+   "file": "StickerO01.png",
+   "w": 558,
+   "h": 600,
+   "transparent": true,
+   "kb": 511,
+   "usedBy": [
+    "Sticker \"ocean_c1\" (Ocean Paradise, cute)"
+   ],
+   "android": "sticker_o01"
+  },
+  {
+   "name": "StickerO02",
+   "file": "StickerO02.png",
+   "w": 600,
+   "h": 551,
+   "transparent": true,
+   "kb": 502,
+   "usedBy": [
+    "Sticker \"ocean_c2\" (Ocean Paradise, cute)"
+   ],
+   "android": "sticker_o02"
+  },
+  {
+   "name": "StickerO03",
+   "file": "StickerO03.png",
+   "w": 600,
+   "h": 541,
+   "transparent": true,
+   "kb": 539,
+   "usedBy": [
+    "Sticker \"ocean_c3\" (Ocean Paradise, cute)"
+   ],
+   "android": "sticker_o03"
+  },
+  {
+   "name": "StickerO04",
+   "file": "StickerO04.png",
+   "w": 600,
+   "h": 539,
+   "transparent": true,
+   "kb": 534,
+   "usedBy": [
+    "Sticker \"ocean_c4\" (Ocean Paradise, cute)"
+   ],
+   "android": "sticker_o04"
+  },
+  {
+   "name": "StickerO05",
+   "file": "StickerO05.png",
+   "w": 600,
+   "h": 528,
+   "transparent": true,
+   "kb": 542,
+   "usedBy": [
+    "Sticker \"ocean_c5\" (Ocean Paradise, cute)"
+   ],
+   "android": "sticker_o05"
+  },
+  {
+   "name": "StickerO06",
+   "file": "StickerO06.png",
+   "w": 600,
+   "h": 544,
+   "transparent": true,
+   "kb": 563,
+   "usedBy": [
+    "Sticker \"ocean_c6\" (Ocean Paradise, cute)"
+   ],
+   "android": "sticker_o06"
+  },
+  {
+   "name": "StickerO07",
+   "file": "StickerO07.png",
+   "w": 451,
+   "h": 600,
+   "transparent": true,
+   "kb": 459,
+   "usedBy": [
+    "Sticker \"ocean_c7\" (Ocean Paradise, cute)"
+   ],
+   "android": "sticker_o07"
+  },
+  {
+   "name": "StickerO08",
+   "file": "StickerO08.png",
+   "w": 600,
+   "h": 569,
+   "transparent": true,
+   "kb": 501,
+   "usedBy": [
+    "Sticker \"ocean_c8\" (Ocean Paradise, cute)"
+   ],
+   "android": "sticker_o08"
+  },
+  {
+   "name": "StickerO09",
+   "file": "StickerO09.png",
+   "w": 600,
+   "h": 548,
+   "transparent": true,
+   "kb": 483,
+   "usedBy": [
+    "Sticker \"ocean_c9\" (Ocean Paradise, cute)"
+   ],
+   "android": "sticker_o09"
+  },
+  {
+   "name": "StickerO10",
+   "file": "StickerO10.png",
+   "w": 597,
+   "h": 600,
+   "transparent": true,
+   "kb": 579,
+   "usedBy": [
+    "Sticker \"ocean_c10\" (Ocean Paradise, cute)"
+   ],
+   "android": "sticker_o10"
+  },
+  {
+   "name": "StickerOE01",
+   "file": "StickerOE01.png",
+   "w": 524,
+   "h": 600,
+   "transparent": true,
+   "kb": 585,
+   "usedBy": [
+    "Sticker \"ocean_e1\" (Ocean Paradise, epic)"
+   ],
+   "android": "sticker_oe01"
+  },
+  {
+   "name": "StickerOE02",
+   "file": "StickerOE02.png",
+   "w": 566,
+   "h": 600,
+   "transparent": true,
+   "kb": 628,
+   "usedBy": [
+    "Sticker \"ocean_e2\" (Ocean Paradise, epic)"
+   ],
+   "android": "sticker_oe02"
+  },
+  {
+   "name": "StickerOE03",
+   "file": "StickerOE03.png",
+   "w": 600,
+   "h": 599,
+   "transparent": true,
+   "kb": 716,
+   "usedBy": [
+    "Sticker \"ocean_e3\" (Ocean Paradise, epic)"
+   ],
+   "android": "sticker_oe03"
+  },
+  {
+   "name": "StickerOE04",
+   "file": "StickerOE04.png",
+   "w": 600,
+   "h": 600,
+   "transparent": true,
+   "kb": 739,
+   "usedBy": [
+    "Sticker \"ocean_e4\" (Ocean Paradise, epic)"
+   ],
+   "android": "sticker_oe04"
+  },
+  {
+   "name": "StickerOE05",
+   "file": "StickerOE05.png",
+   "w": 548,
+   "h": 600,
+   "transparent": true,
+   "kb": 551,
+   "usedBy": [
+    "Sticker \"ocean_e5\" (Ocean Paradise, epic)"
+   ],
+   "android": "sticker_oe05"
+  },
+  {
+   "name": "StickerOE06",
+   "file": "StickerOE06.png",
+   "w": 585,
+   "h": 600,
+   "transparent": true,
+   "kb": 744,
+   "usedBy": [
+    "Sticker \"ocean_e6\" (Ocean Paradise, epic)"
+   ],
+   "android": "sticker_oe06"
+  },
+  {
+   "name": "StickerOE07",
+   "file": "StickerOE07.png",
+   "w": 600,
+   "h": 588,
+   "transparent": true,
+   "kb": 736,
+   "usedBy": [
+    "Sticker \"ocean_e7\" (Ocean Paradise, epic)"
+   ],
+   "android": "sticker_oe07"
+  },
+  {
+   "name": "StickerOE08",
+   "file": "StickerOE08.png",
+   "w": 600,
+   "h": 551,
+   "transparent": true,
+   "kb": 704,
+   "usedBy": [
+    "Sticker \"ocean_e8\" (Ocean Paradise, epic)"
+   ],
+   "android": "sticker_oe08"
+  },
+  {
+   "name": "StickerS01",
+   "file": "StickerS01.png",
+   "w": 600,
+   "h": 497,
+   "transparent": true,
+   "kb": 482,
+   "usedBy": [
+    "Sticker \"science_c1\" (Science Lab, cute)"
+   ],
+   "android": "sticker_s01"
+  },
+  {
+   "name": "StickerS02",
+   "file": "StickerS02.png",
+   "w": 525,
+   "h": 600,
+   "transparent": true,
+   "kb": 452,
+   "usedBy": [
+    "Sticker \"science_c2\" (Science Lab, cute)"
+   ],
+   "android": "sticker_s02"
+  },
+  {
+   "name": "StickerS03",
+   "file": "StickerS03.png",
+   "w": 600,
+   "h": 502,
+   "transparent": true,
+   "kb": 493,
+   "usedBy": [
+    "Sticker \"science_c3\" (Science Lab, cute)"
+   ],
+   "android": "sticker_s03"
+  },
+  {
+   "name": "StickerS04",
+   "file": "StickerS04.png",
+   "w": 600,
+   "h": 548,
+   "transparent": true,
+   "kb": 427,
+   "usedBy": [
+    "Sticker \"science_c4\" (Science Lab, cute)"
+   ],
+   "android": "sticker_s04"
+  },
+  {
+   "name": "StickerS05",
+   "file": "StickerS05.png",
+   "w": 600,
+   "h": 506,
+   "transparent": true,
+   "kb": 385,
+   "usedBy": [
+    "Sticker \"science_c5\" (Science Lab, cute)"
+   ],
+   "android": "sticker_s05"
+  },
+  {
+   "name": "StickerS06",
+   "file": "StickerS06.png",
+   "w": 415,
+   "h": 600,
+   "transparent": true,
+   "kb": 356,
+   "usedBy": [
+    "Sticker \"science_c6\" (Science Lab, cute)"
+   ],
+   "android": "sticker_s06"
+  },
+  {
+   "name": "StickerS07",
+   "file": "StickerS07.png",
+   "w": 575,
+   "h": 600,
+   "transparent": true,
+   "kb": 486,
+   "usedBy": [
+    "Sticker \"science_c7\" (Science Lab, cute)"
+   ],
+   "android": "sticker_s07"
+  },
+  {
+   "name": "StickerS08",
+   "file": "StickerS08.png",
+   "w": 600,
+   "h": 572,
+   "transparent": true,
+   "kb": 441,
+   "usedBy": [
+    "Sticker \"science_c8\" (Science Lab, cute)"
+   ],
+   "android": "sticker_s08"
+  },
+  {
+   "name": "StickerS09",
+   "file": "StickerS09.png",
+   "w": 499,
+   "h": 600,
+   "transparent": true,
+   "kb": 445,
+   "usedBy": [
+    "Sticker \"science_c9\" (Science Lab, cute)"
+   ],
+   "android": "sticker_s09"
+  },
+  {
+   "name": "StickerS10",
+   "file": "StickerS10.png",
+   "w": 600,
+   "h": 494,
+   "transparent": true,
+   "kb": 436,
+   "usedBy": [
+    "Sticker \"science_c10\" (Science Lab, cute)"
+   ],
+   "android": "sticker_s10"
+  },
+  {
+   "name": "StickerSE01",
+   "file": "StickerSE01.png",
+   "w": 600,
+   "h": 541,
+   "transparent": true,
+   "kb": 581,
+   "usedBy": [
+    "Sticker \"science_e1\" (Science Lab, epic)"
+   ],
+   "android": "sticker_se01"
+  },
+  {
+   "name": "StickerSE02",
+   "file": "StickerSE02.png",
+   "w": 600,
+   "h": 564,
+   "transparent": true,
+   "kb": 569,
+   "usedBy": [
+    "Sticker \"science_e2\" (Science Lab, epic)"
+   ],
+   "android": "sticker_se02"
+  },
+  {
+   "name": "StickerSE03",
+   "file": "StickerSE03.png",
+   "w": 600,
+   "h": 488,
+   "transparent": true,
+   "kb": 542,
+   "usedBy": [
+    "Sticker \"science_e3\" (Science Lab, epic)"
+   ],
+   "android": "sticker_se03"
+  },
+  {
+   "name": "StickerSE04",
+   "file": "StickerSE04.png",
+   "w": 600,
+   "h": 529,
+   "transparent": true,
+   "kb": 557,
+   "usedBy": [
+    "Sticker \"science_e4\" (Science Lab, epic)"
+   ],
+   "android": "sticker_se04"
+  },
+  {
+   "name": "StickerSE05",
+   "file": "StickerSE05.png",
+   "w": 600,
+   "h": 558,
+   "transparent": true,
+   "kb": 572,
+   "usedBy": [
+    "Sticker \"science_e5\" (Science Lab, epic)"
+   ],
+   "android": "sticker_se05"
+  },
+  {
+   "name": "StickerX01",
+   "file": "StickerX01.png",
+   "w": 600,
+   "h": 600,
+   "transparent": true,
+   "kb": 588,
+   "usedBy": [
+    "Sticker \"explorer_c1\" (Explorer's Trail, cute)"
+   ],
+   "android": "sticker_x01"
+  },
+  {
+   "name": "StickerX02",
+   "file": "StickerX02.png",
+   "w": 577,
+   "h": 600,
+   "transparent": true,
+   "kb": 659,
+   "usedBy": [
+    "Sticker \"explorer_c2\" (Explorer's Trail, cute)"
+   ],
+   "android": "sticker_x02"
+  },
+  {
+   "name": "StickerX03",
+   "file": "StickerX03.png",
+   "w": 600,
+   "h": 600,
+   "transparent": true,
+   "kb": 634,
+   "usedBy": [
+    "Sticker \"explorer_c3\" (Explorer's Trail, cute)"
+   ],
+   "android": "sticker_x03"
+  },
+  {
+   "name": "StickerX04",
+   "file": "StickerX04.png",
+   "w": 600,
+   "h": 513,
+   "transparent": true,
+   "kb": 604,
+   "usedBy": [
+    "Sticker \"explorer_c4\" (Explorer's Trail, cute)"
+   ],
+   "android": "sticker_x04"
+  },
+  {
+   "name": "StickerX05",
+   "file": "StickerX05.png",
+   "w": 600,
+   "h": 600,
+   "transparent": true,
+   "kb": 704,
+   "usedBy": [
+    "Sticker \"explorer_c5\" (Explorer's Trail, cute)"
+   ],
+   "android": "sticker_x05"
+  },
+  {
+   "name": "StickerXE01",
+   "file": "StickerXE01.png",
+   "w": 600,
+   "h": 600,
+   "transparent": true,
+   "kb": 796,
+   "usedBy": [
+    "Sticker \"explorer_e1\" (Explorer's Trail, epic)"
+   ],
+   "android": "sticker_xe01"
+  },
+  {
+   "name": "StickerXE02",
+   "file": "StickerXE02.png",
+   "w": 600,
+   "h": 595,
+   "transparent": true,
+   "kb": 721,
+   "usedBy": [
+    "Sticker \"explorer_e2\" (Explorer's Trail, epic)"
+   ],
+   "android": "sticker_xe02"
+  },
+  {
+   "name": "StickerXE03",
+   "file": "StickerXE03.png",
+   "w": 600,
+   "h": 576,
+   "transparent": true,
+   "kb": 733,
+   "usedBy": [
+    "Sticker \"explorer_e3\" (Explorer's Trail, epic)"
+   ],
+   "android": "sticker_xe03"
+  },
+  {
+   "name": "StickerXE04",
+   "file": "StickerXE04.png",
+   "w": 600,
+   "h": 600,
+   "transparent": true,
+   "kb": 796,
+   "usedBy": [
+    "Sticker \"explorer_e4\" (Explorer's Trail, epic)"
+   ],
+   "android": "sticker_xe04"
+  },
+  {
+   "name": "StickerXE05",
+   "file": "StickerXE05.png",
+   "w": 600,
+   "h": 512,
+   "transparent": true,
+   "kb": 628,
+   "usedBy": [
+    "Sticker \"explorer_e5\" (Explorer's Trail, epic)"
+   ],
+   "android": "sticker_xe05"
+  },
+  {
+   "name": "TimedChallengeIcon",
+   "file": "TimedChallengeIcon.png",
+   "w": 1254,
+   "h": 1254,
+   "transparent": true,
+   "kb": 2120,
+   "usedBy": [
+    "referenced in HomeView"
+   ],
+   "android": "timed_challenge_icon"
+  },
+  {
+   "name": "TrophyAchieveFoot",
+   "file": "TrophyAchieveFoot.png",
+   "w": 941,
+   "h": 368,
+   "transparent": false,
+   "kb": 509,
+   "usedBy": [
+    "referenced in TrophyRoomView"
+   ],
+   "android": "trophy_achieve_foot"
+  },
+  {
+   "name": "TrophyAchieveHead",
+   "file": "TrophyAchieveHead.png",
+   "w": 941,
+   "h": 305,
+   "transparent": false,
+   "kb": 515,
+   "usedBy": [
+    "referenced in TrophyRoomView"
+   ],
+   "android": "trophy_achieve_head"
+  },
+  {
+   "name": "TrophyArch",
+   "file": "TrophyArch.png",
+   "w": 420,
+   "h": 480,
+   "transparent": true,
+   "kb": 144,
+   "usedBy": [
+    "referenced in TrophyRoomView"
+   ],
+   "android": "trophy_arch"
+  },
+  {
+   "name": "TrophyBanner",
+   "file": "TrophyBanner.png",
+   "w": 1200,
+   "h": 400,
+   "transparent": true,
+   "kb": 484,
+   "usedBy": [
+    "referenced in TrophyRoomView"
+   ],
+   "android": "trophy_banner"
+  },
+  {
+   "name": "TrophyChest",
+   "file": "TrophyChest.png",
+   "w": 420,
+   "h": 417,
+   "transparent": true,
+   "kb": 227,
+   "usedBy": [
+    "referenced in TrophyRoomView"
+   ],
+   "android": "trophy_chest"
+  },
+  {
+   "name": "TrophyPlate",
+   "file": "TrophyPlate.png",
+   "w": 600,
+   "h": 137,
+   "transparent": true,
+   "kb": 92,
+   "usedBy": [
+    "referenced in TrophyRoomView"
+   ],
+   "android": "trophy_plate"
+  },
+  {
+   "name": "TrophyRoomBG",
+   "file": "TrophyRoomBG.jpg",
+   "w": 941,
+   "h": 1672,
+   "transparent": false,
+   "kb": 300,
+   "usedBy": [
+    "referenced in TrophyRoomView"
+   ],
+   "android": "trophy_room_bg"
+  },
+  {
+   "name": "TrophyRoomIcon",
+   "file": "TrophyRoomIcon.png",
+   "w": 583,
+   "h": 600,
+   "transparent": true,
+   "kb": 583,
+   "usedBy": [
+    "referenced in HomeView"
+   ],
+   "android": "trophy_room_icon"
+  },
+  {
+   "name": "TrophyRoomScene",
+   "file": "TrophyRoomScene.png",
+   "w": 941,
+   "h": 1672,
+   "transparent": false,
+   "kb": 2413,
+   "usedBy": [
+    "referenced in TrophyRoomView"
+   ],
+   "android": "trophy_room_scene"
+  }
+ ],
+ "unreferenced": [
+  "BgAdventureMap",
+  "DailyBadge",
+  "StickerC03",
+  "StickerC07",
+  "StickerC10",
+  "StickerC14",
+  "StickerC15",
+  "StickerC16",
+  "StickerC17",
+  "StickerC18",
+  "StickerC19",
+  "StickerC20",
+  "StickerE01",
+  "StickerE02",
+  "StickerE03",
+  "StickerE04",
+  "StickerE05",
+  "StickerE06",
+  "StickerE07",
+  "StickerE08",
+  "StickerE09",
+  "StickerE10",
+  "StickerE11",
+  "StickerE12",
+  "StickerE13",
+  "StickerE14",
+  "StickerE15",
+  "StickerE16",
+  "StickerE17"
+ ],
+ "androidNaming": "Android resource names must be lowercase a-z, 0-9 and _. \"android\" gives the name used by export_assets.py, e.g. StickerXE01 -> sticker_xe01.",
+ "sounds": [
+  {
+   "file": "QuizApp/Sounds/correct.wav",
+   "android": "res/raw/correct.wav"
+  },
+  {
+   "file": "QuizApp/Sounds/wrong.wav",
+   "android": "res/raw/wrong.wav"
+  },
+  {
+   "file": "QuizApp/Sounds/pageflip.wav",
+   "android": "res/raw/pageflip.wav"
+  },
+  {
+   "file": "QuizApp/Sounds/stickerpop.wav",
+   "android": "res/raw/stickerpop.wav"
+  },
+  {
+   "file": "QuizApp/Sounds/music_map.mp3",
+   "android": "res/raw/music_map.mp3"
+  }
+ ]
+}
