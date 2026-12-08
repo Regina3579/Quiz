@@ -359,6 +359,9 @@ struct GlossyPill: View {
                        Color(red: 0.92, green: 0.15, blue: 0.62)]
     static let blue = [Color(red: 0.24, green: 0.44, blue: 0.96),
                        Color(red: 0.12, green: 0.20, blue: 0.72)]
+    /// "Learn From Mistakes": warm, and plainly not the Play Again pink.
+    static let orange = [Color(red: 1.00, green: 0.69, blue: 0.24),
+                         Color(red: 0.94, green: 0.42, blue: 0.09)]
     static let calm = [Color(red: 0.45, green: 0.36, blue: 0.72),
                        Color(red: 0.26, green: 0.18, blue: 0.52)]
 

@@ -26,6 +26,10 @@ final class ProQuizViewModel: ObservableObject {
     /// Per-question record, used for the recap row on the results screen.
     @Published private(set) var results: [Bool] = []
 
+    /// The answer tapped for each question faced, lined up with `results`.
+    /// Nil where the clock ran out first.
+    @Published private(set) var picks: [Int?] = []
+
     /// How many correct answers in a row right now.
     @Published private(set) var streak = 0
     /// The best streak reached during the round.
@@ -94,6 +98,13 @@ final class ProQuizViewModel: ObservableObject {
     /// True once the child has faced every question in the round.
     private var finished: Bool { results.count >= totalQuestions }
 
+    /// The questions answered wrongly (or timed out) this round, for
+    /// "Learn From Mistakes".
+    var mistakes: [Mistake] {
+        Mistake.of(questions: questions, results: results, picks: picks,
+                   nilPickIsTimeout: isTimed)
+    }
+
     /// The live streak multiplier, for the badge on screen.
     var streakMultiplier: Int { mode.streakMultiplier }
 
@@ -107,7 +118,7 @@ final class ProQuizViewModel: ObservableObject {
         hasAnswered = true
 
         let correct = currentQuestion.isCorrect(index)
-        record(correct: correct)
+        record(correct: correct, pick: index)
 
         if correct {
             Sound.correct()
@@ -129,13 +140,14 @@ final class ProQuizViewModel: ObservableObject {
         timedOut = true
         selectedOption = nil
         hasAnswered = true
-        record(correct: false)
+        record(correct: false, pick: nil)
         Sound.wrong()
         if mode.endsOnWrongAnswer { endedEarly = true }
     }
 
-    private func record(correct: Bool) {
+    private func record(correct: Bool, pick: Int?) {
         results.append(correct)
+        picks.append(pick)
         if correct {
             score += 1
             streak += 1
@@ -178,6 +190,7 @@ final class ProQuizViewModel: ObservableObject {
         hasAnswered = false
         isFinished = false
         results = []
+        picks = []
         streak = 0
         bestStreak = 0
         endedEarly = false

@@ -13,6 +13,7 @@ A bright, cute and playful quiz app for kids, built entirely in **SwiftUI**.
 - ⭐ **Star rewards** — kids earn up to 3 stars per quiz, revealed with a fun pop animation.
 - 🎉 **Confetti celebration** — a shower of emoji confetti rains down for great scores.
 - ✅ **Gentle, encouraging feedback** — answers turn green/red with friendly explanations and cheerful messages ("Superstar!", "Great Job!").
+- 📖 **Learn From Mistakes** — when a level, Daily Challenge or Pro round has wrong answers, the result screen shows a "Learn My N Mistakes" button. It lists each missed question with the child's answer, the right answer and the "Did you know?" fact, then lets them practise just those questions again. Practice earns no gems and changes no progress; any still wrong can be tried again.
 - ⏱️ **Relaxed timer** — a soft 30-second ring so little ones never feel rushed.
 - 📳 **Haptic feedback** and a colorful, immersive per-category theme throughout.
 
@@ -35,6 +36,7 @@ QuizApp/
 ├─ QuizAppApp.swift          # App entry point
 ├─ Models/
 │  ├─ Question.swift         # A single question + answers
+│  ├─ Mistake.swift          # A wrong answer, for Learn From Mistakes
 │  └─ Quiz.swift             # A themed adventure (emoji, colors, questions)
 ├─ ViewModels/
 │  └─ QuizViewModel.swift    # Game state machine (timer, score, flow)
@@ -42,6 +44,7 @@ QuizApp/
 │  ├─ HomeView.swift         # Cheerful welcome + grid of adventures
 │  ├─ QuizView.swift         # Colorful gameplay screen
 │  ├─ ResultView.swift       # Star rewards + confetti celebration
+│  ├─ MistakeReviewView.swift # Learn From Mistakes: review + practice
 │  └─ Components/            # Reusable building blocks
 │     ├─ AnswerButton.swift
 │     ├─ CategoryCard.swift

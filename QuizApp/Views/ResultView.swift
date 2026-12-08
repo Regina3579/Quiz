@@ -36,6 +36,9 @@ struct ResultView: View {
     /// The cup party, when the round earned one. Held until the child taps it
     /// away, so the result underneath waits its turn.
     @State private var celebration: Celebration?
+    /// The missed questions, while "Learn From Mistakes" is open over the
+    /// result. Snapshotted when it opens, so Play Again cannot pull them away.
+    @State private var reviewing: [Mistake]?
 
     private var earned: Int { model.starsEarned }
 
@@ -112,6 +115,16 @@ struct ResultView: View {
                     .transition(.opacity)
                     .zIndex(10)
                 }
+
+                if let reviewing {
+                    MistakeReviewView(mistakes: reviewing,
+                                      accent: model.island.palette.end,
+                                      background: { QuizBackground(island: model.island) }) {
+                        withAnimation(.easeOut(duration: 0.25)) { self.reviewing = nil }
+                    }
+                    .transition(.opacity)
+                    .zIndex(20)
+                }
             }
         }
         .onAppear { animateIn() }
@@ -161,6 +174,13 @@ struct ResultView: View {
 
     private func actions(_ w: CGFloat) -> some View {
         VStack(spacing: w * 0.028) {
+            let mistakes = model.mistakes
+            if !mistakes.isEmpty {
+                LearnMistakesButton(count: mistakes.count, width: w) {
+                    withAnimation(.easeIn(duration: 0.25)) { reviewing = mistakes }
+                }
+            }
+
             Button {
                 Haptics.play(.light)
                 withAnimation {

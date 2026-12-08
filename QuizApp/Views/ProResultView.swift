@@ -32,6 +32,9 @@ struct ProResultView: View {
     @State private var gemsShown = 0
     /// Trophy Room awards this round won, snapshotted as it was banked.
     @State private var awardsWon: [Achievement] = []
+    /// The missed questions, while "Learn From Mistakes" is open over the
+    /// result. Snapshotted when it opens, so Play Again cannot pull them away.
+    @State private var reviewing: [Mistake]?
 
     private var mode: ProMode { model.mode }
     private var playerName: String { Player.name }
@@ -92,6 +95,16 @@ struct ProResultView: View {
                     ConfettiView(isActive: celebrate)
                         .ignoresSafeArea()
                         .allowsHitTesting(false)
+                }
+
+                if let reviewing {
+                    MistakeReviewView(mistakes: reviewing,
+                                      accent: mode.palette.end,
+                                      background: { ProBackground() }) {
+                        withAnimation(.easeOut(duration: 0.25)) { self.reviewing = nil }
+                    }
+                    .transition(.opacity)
+                    .zIndex(20)
                 }
             }
         }
@@ -173,6 +186,13 @@ struct ProResultView: View {
 
     private func actions(_ w: CGFloat) -> some View {
         VStack(spacing: w * 0.028) {
+            let mistakes = model.mistakes
+            if !mistakes.isEmpty {
+                LearnMistakesButton(count: mistakes.count, width: w) {
+                    withAnimation(.easeIn(duration: 0.25)) { reviewing = mistakes }
+                }
+            }
+
             // A once-a-day mode cannot be replayed for more gems today.
             if mode.isOncePerDay {
                 GlossyPill(text: "Come back tomorrow for a new set",
@@ -186,6 +206,7 @@ struct ProResultView: View {
                     gemsShown = 0
                     recorded = false
                     isNewBest = false
+                    reviewing = nil
                     withAnimation { model.restart() }
                     animateIn()
                 } label: {

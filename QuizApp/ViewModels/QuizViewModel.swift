@@ -28,6 +28,11 @@ final class QuizViewModel: ObservableObject {
     /// Per-question record of correctness, used for the recap row.
     @Published private(set) var results: [Bool] = []
 
+    /// The answer tapped for each question faced, lined up with `results`.
+    /// Kept so the result screen can show "Learn From Mistakes". Nil only for
+    /// a question answered before an update that started keeping picks.
+    @Published private(set) var picks: [Int?] = []
+
     init(island: Island, level: Level) {
         self.island = island
         self.level = level
@@ -54,6 +59,12 @@ final class QuizViewModel: ObservableObject {
         return Int((Double(score) / Double(totalQuestions) * 100).rounded())
     }
 
+    /// The questions answered wrongly this round, for "Learn From Mistakes".
+    var mistakes: [Mistake] {
+        Mistake.of(questions: questions, results: results, picks: picks,
+                   nilPickIsTimeout: false)
+    }
+
     /// Stars earned for this attempt, 0…3.
     var starsEarned: Int {
         switch scorePercent {
@@ -74,6 +85,7 @@ final class QuizViewModel: ObservableObject {
         let correct = currentQuestion.isCorrect(index)
         if correct { score += 1 }
         results.append(correct)
+        picks.append(index)
 
         // Cheery sound + vibration for correct, buzzer + vibration for wrong.
         if correct { Sound.correct() } else { Sound.wrong() }
@@ -179,6 +191,7 @@ final class QuizViewModel: ObservableObject {
         hasAnswered = false
         isFinished = false
         results = []
+        picks = []
         eliminated = []
         clue = nil
         QuizResume.discard(islandID: island.id, level: level.number)
@@ -199,6 +212,7 @@ final class QuizViewModel: ObservableObject {
             currentIndex: currentIndex,
             score: score,
             results: results,
+            picks: picks,
             selectedOption: selectedOption,
             hasAnswered: hasAnswered,
             eliminated: eliminated.sorted(),
@@ -236,6 +250,13 @@ final class QuizViewModel: ObservableObject {
         currentIndex = saved.currentIndex
         score = saved.score
         results = saved.results
+        // Saves from before picks were kept have none; their mistakes still
+        // show, just without "Your answer".
+        if let savedPicks = saved.picks, savedPicks.count == saved.results.count {
+            picks = savedPicks
+        } else {
+            picks = Array(repeating: nil, count: saved.results.count)
+        }
         selectedOption = saved.hasAnswered ? saved.selectedOption : nil
         hasAnswered = saved.hasAnswered
         eliminated = Set(saved.eliminated)
@@ -260,6 +281,9 @@ enum QuizResume {
         let currentIndex: Int
         let score: Int
         let results: [Bool]
+        /// The answer tapped for each question. Optional so saves written
+        /// before it was added still load.
+        let picks: [Int?]?
         let selectedOption: Int?
         let hasAnswered: Bool
         let eliminated: [Int]
