@@ -485,7 +485,10 @@ Over the island background with the result scrim; scrolls if needed.
    `pro_result_crest`, total counting up, rows: ⭐️ "{n} correct × 5" +n·5,
    🔥 "3 in a row" +5, 🔥 "5 in a row" +10, 🎁 "Perfect round bonus" +20.
 7. Reward chest if any award was won (§5.8).
-8. **"Play Again"** (pink glossy pill) and **"Back to Trail"** (blue).
+8. **"Review Wrong Answers ({n})"** (teal glossy pill `#1FBFA8 → #0E8277`,
+   lightbulb; "Review Wrong Answer" for one) — only when something was wrong.
+   Opens Learn from Mistakes (§5.20).
+9. **"Play Again"** (pink glossy pill) and **"Back to Trail"** (blue).
 - Confetti when 2–3 stars. Success haptic.
 - Saving happens once, when this screen first appears (§7).
 
@@ -621,8 +624,8 @@ Line: "You got {s} out of {n}!" or "You got {s} right before the run
 ended." Gold badge **"New personal best!"** when the score beats the saved
 best for that mode. Marks row, gem panel (✅ "{n} correct × 5", 🔥 "3 in a
 row (double)", 🔥 "5 in a row (double)", 🎁 "Perfect round bonus" or
-"Perfect Daily bonus", 🏁 "{mode} completed"), reward chest. Buttons: **Play
-Again** + **Back to Pro** (or **Back to Map** for the Daily). Confetti when
+"Perfect Daily bonus", 🏁 "{mode} completed"), reward chest. Buttons: **Review Wrong Answers** (when any were
+wrong, §5.20), **Play Again** + **Back to Pro** (or **Back to Map** for the Daily). Confetti when
 perfect or at most one wrong.
 
 ### 5.16 Sticker Book
@@ -705,6 +708,31 @@ toggle 🔔 **"Sound Effects"** — "Chimes, page turns and taps"; when music
 is on, 🔉 **"How loud"** slider 10–100 % with the percentage; 💡 "The music
 always sits well under the questions, and drops back on its own whenever
 anything is being read aloud."; **Done**. Changes apply immediately.
+
+### 5.20 Learn from Mistakes (Review Wrong Answers)
+Full screen over the result, on the island's (or mode's) gradient with a
+black 18 % wash. Opened from either result screen; free, no gems.
+- Header: ✕ (back to results), **"Learn from Mistakes"**, subtitle
+  "{island} · Level {n}" or the mode title; progress dots (gold for done).
+- One wrong question at a time. White card: "Question {n}" chip in the
+  island's dark colour, "{i} of {total}", the question (bold 21), and a
+  guide line: "Can you find the right answer this time?" / "⏰ Time ran out
+  on this one. Can you find the right answer?" / "Not quite — try another
+  one!" / "Yes! You got it this time! 🎉" / "Yes! You worked it out! 🎉" /
+  "Here is the right answer. Now you know it! 💡".
+- Four answer rows (letter badge A–D, bold 18). The answer picked in the
+  round is already crossed with a red ✕ and **"You picked this"**, and cannot
+  be tapped. Tap another: wrong → red ✕, crossed out, soft wrong sound; right
+  → green ✓ with glow, correct chime. Underlined **"Show me the answer"**
+  reveals it without a try.
+- Once solved or shown: the cream "💡 Did you know?" card with the
+  explanation, and **"Next Mistake"** / **"All Done!"** (nextButton gradient).
+- End card: 🌟 (all fixed alone) or 📚; "You fixed them all, {name}!" /
+  "Great learning, {name}!"; "You worked out {x} of {n} by yourself. Now you
+  know them all!"; "Play again to win more stars!"; **"Back to Results"**.
+- Needs the answer tapped on each question: record it alongside the
+  right/wrong list (and in the resume save, key `picks`, null when the clock
+  ran out).
 
 ---
 

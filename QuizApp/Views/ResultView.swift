@@ -36,6 +36,8 @@ struct ResultView: View {
     /// The cup party, when the round earned one. Held until the child taps it
     /// away, so the result underneath waits its turn.
     @State private var celebration: Celebration?
+    /// "Review Wrong Answers" is open.
+    @State private var reviewing = false
 
     private var earned: Int { model.starsEarned }
 
@@ -115,6 +117,13 @@ struct ResultView: View {
             }
         }
         .onAppear { animateIn() }
+        .fullScreenCover(isPresented: $reviewing) {
+            MistakeReviewView(mistakes: model.mistakes,
+                              palette: model.island.palette,
+                              subtitle: "\(model.island.name) · Level \(model.level.number)") {
+                reviewing = false
+            }
+        }
     }
 
     /// The island's own scene is behind this screen, and a reef or a castle is
@@ -161,6 +170,21 @@ struct ResultView: View {
 
     private func actions(_ w: CGFloat) -> some View {
         VStack(spacing: w * 0.028) {
+            // Only when something went wrong: a way back over those questions
+            // to try them again and read the fact behind each one.
+            if !model.mistakes.isEmpty {
+                Button {
+                    Haptics.play(.light)
+                    reviewing = true
+                } label: {
+                    GlossyPill(text: model.mistakes.count == 1 ? "Review Wrong Answer"
+                                                                 : "Review Wrong Answers (\(model.mistakes.count))",
+                               icon: "lightbulb.fill",
+                               face: GlossyPill.teal, width: w)
+                }
+                .buttonStyle(PressableButtonStyle())
+            }
+
             Button {
                 Haptics.play(.light)
                 withAnimation {

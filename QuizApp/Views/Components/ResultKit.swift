@@ -361,6 +361,10 @@ struct GlossyPill: View {
                        Color(red: 0.12, green: 0.20, blue: 0.72)]
     static let calm = [Color(red: 0.45, green: 0.36, blue: 0.72),
                        Color(red: 0.26, green: 0.18, blue: 0.52)]
+    /// "Review Wrong Answers": a calm sea-green, so it reads as help rather
+    /// than as a telling-off. (#1FBFA8 → #0E8277)
+    static let teal = [Color(red: 0.12, green: 0.75, blue: 0.66),
+                       Color(red: 0.05, green: 0.51, blue: 0.47)]
 
     var body: some View {
         HStack(spacing: width * 0.028) {

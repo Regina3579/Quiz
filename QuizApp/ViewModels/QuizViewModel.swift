@@ -28,6 +28,16 @@ final class QuizViewModel: ObservableObject {
     /// Per-question record of correctness, used for the recap row.
     @Published private(set) var results: [Bool] = []
 
+    /// The answer tapped on each question so far, in step with `results`.
+    /// Kept so the result screen can go back over the ones that went wrong
+    /// and show what was picked next to what was right.
+    @Published private(set) var picks: [Int?] = []
+
+    /// The questions this round got wrong, for "Review Wrong Answers".
+    var mistakes: [Mistake] {
+        Mistake.list(questions: questions, results: results, picks: picks)
+    }
+
     init(island: Island, level: Level) {
         self.island = island
         self.level = level
@@ -74,6 +84,7 @@ final class QuizViewModel: ObservableObject {
         let correct = currentQuestion.isCorrect(index)
         if correct { score += 1 }
         results.append(correct)
+        picks.append(index)
 
         // Cheery sound + vibration for correct, buzzer + vibration for wrong.
         if correct { Sound.correct() } else { Sound.wrong() }
@@ -179,6 +190,7 @@ final class QuizViewModel: ObservableObject {
         hasAnswered = false
         isFinished = false
         results = []
+        picks = []
         eliminated = []
         clue = nil
         QuizResume.discard(islandID: island.id, level: level.number)
@@ -199,6 +211,7 @@ final class QuizViewModel: ObservableObject {
             currentIndex: currentIndex,
             score: score,
             results: results,
+            picks: picks,
             selectedOption: selectedOption,
             hasAnswered: hasAnswered,
             eliminated: eliminated.sorted(),
@@ -236,6 +249,14 @@ final class QuizViewModel: ObservableObject {
         currentIndex = saved.currentIndex
         score = saved.score
         results = saved.results
+        // Saves made before picks were remembered have none; the review then
+        // shows the right answer without naming the one that was tapped.
+        if let savedPicks = saved.picks, savedPicks.count == saved.results.count {
+            picks = savedPicks
+        } else {
+            picks = Array(repeating: nil, count: saved.results.count)
+            if saved.hasAnswered, !picks.isEmpty { picks[picks.count - 1] = saved.selectedOption }
+        }
         selectedOption = saved.hasAnswered ? saved.selectedOption : nil
         hasAnswered = saved.hasAnswered
         eliminated = Set(saved.eliminated)
@@ -260,6 +281,9 @@ enum QuizResume {
         let currentIndex: Int
         let score: Int
         let results: [Bool]
+        /// Answers tapped so far. Optional so saves written by 1.0.1, which
+        /// did not have it, still load.
+        var picks: [Int?]? = nil
         let selectedOption: Int?
         let hasAnswered: Bool
         let eliminated: [Int]

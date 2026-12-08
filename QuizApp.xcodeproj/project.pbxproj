@@ -26,6 +26,7 @@
 		AB0000000000000000000062 /* TrophyRoomView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000063 /* TrophyRoomView.swift */; };
 		AB0000000000000000000064 /* RewardChestView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000065 /* RewardChestView.swift */; };
 		AB0000000000000000000080 /* CelebrationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000081 /* CelebrationView.swift */; };
+		AB0000000000000000000084 /* MistakeReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000085 /* MistakeReviewView.swift */; };
 		AB0000000000000000000066 /* Music.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000067 /* Music.swift */; };
 		AB0000000000000000000068 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000069 /* SettingsView.swift */; };
 		AB000000000000000000006E /* ProUnlockView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000000000000000000006F /* ProUnlockView.swift */; };
@@ -78,6 +79,7 @@
 		AB0000000000000000000063 /* TrophyRoomView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrophyRoomView.swift; sourceTree = "<group>"; };
 		AB0000000000000000000065 /* RewardChestView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RewardChestView.swift; sourceTree = "<group>"; };
 		AB0000000000000000000081 /* CelebrationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CelebrationView.swift; sourceTree = "<group>"; };
+		AB0000000000000000000085 /* MistakeReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MistakeReviewView.swift; sourceTree = "<group>"; };
 		AB0000000000000000000067 /* Music.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Music.swift; sourceTree = "<group>"; };
 		AB0000000000000000000069 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		AB000000000000000000006F /* ProUnlockView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProUnlockView.swift; sourceTree = "<group>"; };
@@ -200,6 +202,7 @@
 				AB0000000000000000000071 /* HintPromptView.swift */,
 				AB0000000000000000000065 /* RewardChestView.swift */,
 				AB0000000000000000000081 /* CelebrationView.swift */,
+				AB0000000000000000000085 /* MistakeReviewView.swift */,
 				AB0000000000000000000026 /* Components */,
 			);
 			path = Views;
@@ -344,6 +347,7 @@
 				AB0000000000000000000062 /* TrophyRoomView.swift in Sources */,
 				AB0000000000000000000064 /* RewardChestView.swift in Sources */,
 				AB0000000000000000000080 /* CelebrationView.swift in Sources */,
+				AB0000000000000000000084 /* MistakeReviewView.swift in Sources */,
 				AB0000000000000000000066 /* Music.swift in Sources */,
 				AB0000000000000000000068 /* SettingsView.swift in Sources */,
 				AB000000000000000000006E /* ProUnlockView.swift in Sources */,
@@ -494,7 +498,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 5;
+				CURRENT_PROJECT_VERSION = 6;
 				DEVELOPMENT_ASSET_PATHS = "\"QuizApp/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -524,7 +528,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 5;
+				CURRENT_PROJECT_VERSION = 6;
 				DEVELOPMENT_ASSET_PATHS = "\"QuizApp/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;

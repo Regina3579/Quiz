@@ -32,6 +32,8 @@ struct ProResultView: View {
     @State private var gemsShown = 0
     /// Trophy Room awards this round won, snapshotted as it was banked.
     @State private var awardsWon: [Achievement] = []
+    /// "Review Wrong Answers" is open.
+    @State private var reviewing = false
 
     private var mode: ProMode { model.mode }
     private var playerName: String { Player.name }
@@ -96,6 +98,13 @@ struct ProResultView: View {
             }
         }
         .onAppear { animateIn() }
+        .fullScreenCover(isPresented: $reviewing) {
+            MistakeReviewView(mistakes: model.mistakes,
+                              palette: mode.palette,
+                              subtitle: mode.title) {
+                reviewing = false
+            }
+        }
     }
 
     /// The painted night scene, or the Pro room's own sky if it is missing.
@@ -173,6 +182,21 @@ struct ProResultView: View {
 
     private func actions(_ w: CGFloat) -> some View {
         VStack(spacing: w * 0.028) {
+            // Only when something went wrong: a way back over those questions
+            // to try them again and read the fact behind each one.
+            if !model.mistakes.isEmpty {
+                Button {
+                    Haptics.play(.light)
+                    reviewing = true
+                } label: {
+                    GlossyPill(text: model.mistakes.count == 1 ? "Review Wrong Answer"
+                                                                 : "Review Wrong Answers (\(model.mistakes.count))",
+                               icon: "lightbulb.fill",
+                               face: GlossyPill.teal, width: w)
+                }
+                .buttonStyle(PressableButtonStyle())
+            }
+
             // A once-a-day mode cannot be replayed for more gems today.
             if mode.isOncePerDay {
                 GlossyPill(text: "Come back tomorrow for a new set",

@@ -26,6 +26,16 @@ final class ProQuizViewModel: ObservableObject {
     /// Per-question record, used for the recap row on the results screen.
     @Published private(set) var results: [Bool] = []
 
+    /// The answer tapped on each question faced, in step with `results`;
+    /// nil where the clock ran out first.
+    @Published private(set) var picks: [Int?] = []
+
+    /// The questions this round got wrong, for "Review Wrong Answers".
+    var mistakes: [Mistake] {
+        Mistake.list(questions: questions, results: results, picks: picks,
+                     unansweredMeansTimeUp: mode.secondsPerQuestion != nil)
+    }
+
     /// How many correct answers in a row right now.
     @Published private(set) var streak = 0
     /// The best streak reached during the round.
@@ -107,6 +117,7 @@ final class ProQuizViewModel: ObservableObject {
         hasAnswered = true
 
         let correct = currentQuestion.isCorrect(index)
+        picks.append(index)
         record(correct: correct)
 
         if correct {
@@ -129,6 +140,7 @@ final class ProQuizViewModel: ObservableObject {
         timedOut = true
         selectedOption = nil
         hasAnswered = true
+        picks.append(nil)
         record(correct: false)
         Sound.wrong()
         if mode.endsOnWrongAnswer { endedEarly = true }
@@ -178,6 +190,7 @@ final class ProQuizViewModel: ObservableObject {
         hasAnswered = false
         isFinished = false
         results = []
+        picks = []
         streak = 0
         bestStreak = 0
         endedEarly = false
